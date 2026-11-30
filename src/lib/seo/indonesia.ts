@@ -35,6 +35,8 @@ export const indonesiaKeywords = [
   "Gently face cream",
   "Beeme baby lotion",
   "Bumbu Bunda Elia MPASI",
+  "harga Bunda Elia santan original",
+  "santan MPASI 6 bulan",
   "perlengkapan bayi baru lahir",
   "perlengkapan bayi anak",
   "peralatan bayi",
@@ -139,6 +141,8 @@ export const categorySeoKeywords: Record<string, string[]> = {
     "bubur bayi",
     "makanan pendamping ASI Bali",
     "Bunda Elia MPASI",
+    "harga Bunda Elia santan original",
+    "santan MPASI 6 bulan",
     "beli MPASI online",
   ],
   "perawatan-kulit-bayi": [
@@ -181,6 +185,11 @@ export const categoryPageHeadings: Record<string, string> = {
   popok: "Popok Makuku & MamyPoko di toko HiMoon Badung",
   "peralatan-bayi": "Peralatan makan bayi di toko HiMoon Badung",
   "perawatan-bibir": "Perawatan bibir bayi di toko HiMoon Badung",
+};
+
+export const productPageTitles: Record<string, string> = {
+  "bumbu-bunda-elia-coconut-milk-powder-santan-mpasi-santan-anak-bb-booster-mpasi-s":
+    "Harga Bunda Elia Santan Original | Coconut Milk Powder MPASI 6 Bulan Badung",
 };
 
 export const categoryPageDescriptions: Record<string, string> = {

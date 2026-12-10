@@ -30,6 +30,12 @@ export const keywordStrategy = {
       path: "/blog/beli-sunscreen-bayi",
     },
     {
+      query: "harga Moell body lotion original",
+      intent: "commercial",
+      why: "P0 skincare cluster SKU with catalog Rp76.000; converts lotion-vs-Beeme-vs-Gently searches to Shopee himoonbabykids.",
+      path: "/blog/harga-moell-body-lotion-original",
+    },
+    {
       query: "toko MPASI Bali",
       intent: "commercial-local",
       why: "MPASI Store Bali owns the generic head term; we compete on Badung + Shopee + Bunda Elia.",

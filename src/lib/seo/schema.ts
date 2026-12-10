@@ -192,7 +192,7 @@ export function articleSchema(guide: BlogPost) {
       name: siteConfig.name,
       logo: {
         "@type": "ImageObject",
-        url: `${siteConfig.url}/logo.png",
+        url: `${siteConfig.url}/logo.png`,
       },
     },
     speakable: {

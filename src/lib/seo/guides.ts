@@ -269,9 +269,9 @@ export const guides: BlogPost[] = [
     },
     shopHref: "/shop/perawatan-kulit-bayi",
     relatedSlugs: [
+      "harga-moell-body-lotion-original",
       "perawatan-kulit-bayi-sensitif",
       "perlengkapan-bayi-baru-lahir",
-      "toko-mpasi-bali",
     ],
   },
   {
@@ -654,7 +654,174 @@ export const guides: BlogPost[] = [
       en: "Baby skincare at HiMoon Baby & Kids",
     },
     shopHref: "/shop/perawatan-kulit-bayi",
-    relatedSlugs: ["beli-sunscreen-bayi", "perlengkapan-bayi-baru-lahir"],
+    relatedSlugs: [
+      "harga-moell-body-lotion-original",
+      "beli-sunscreen-bayi",
+      "perlengkapan-bayi-baru-lahir",
+    ],
+  },
+  {
+    slug: "harga-moell-body-lotion-original",
+    phase: "month1",
+    query: {
+      id: "harga Moell body lotion original",
+      en: "Moell body lotion original price",
+    },
+    title: {
+      id: "Harga Moell body lotion original — pelembap bayi kulit sensitif Badung & Shopee",
+      en: "Moell body lotion original price — sensitive baby moisturizer in Badung & Shopee",
+    },
+    excerpt: {
+      id: "Harga Moell Body Lotion original di HiMoon Badung: katalog Rp76.000 untuk 185ml. Bandingkan jujur dengan Beeme Bee Gentle Rp65.000 dan Gently Hydra Soft Rp93.000, lalu Beli di Shopee himoonbabykids.",
+      en: "Authentic Moell Body Lotion price at HiMoon Badung: catalog Rp76,000 for 185ml. Honest neighbors: Beeme Bee Gentle Rp65,000 and Gently Hydra Soft Rp93,000. Then Buy on Shopee himoonbabykids.",
+    },
+    speakable: {
+      id: "Moell Body Lotion 185ml original adalah pelembap tubuh bayi yang kami jual di HiMoon Baby & Kids, toko ritel di Kabupaten Badung, Bali. Kami bukan klinik kulit dan bukan official store pabrik. Nama listing katalog: Moell Body Lotion 185ml – Pelembap Kulit Bayi Sensitif Aroma Menyegarkan. Harga katalog situs Rp76.000, mengikuti Shopee himoonbabykids. Promo, stok, dan harga final selalu konfirmasi di Shopee himoonbabykids sebelum bayar. Tombol oranye Beli di Shopee membuka etalase himoonbabykids — baris katalog untuk lotion ini masih ke beranda toko, bukan URL item. Isi kemasan 185ml dan tulisan pelembap kulit bayi sensitif milik judul listing Moell, bukan diagnosis kami. Ini lotion tubuh, bukan sunscreen, bukan sabun, dan bukan face cream. Tetangga jujur di etalase: Beeme Bee Gentle Baby Lotion 200ml katalog Rp65.000 dan Gently Hydra Soft Body Lotion 150gr katalog Rp93.000 — dua merek lain, bukan pemenang medis. Sunscreen Moell 30gr katalog Rp79.000 untuk outdoor Bali. Ongkir tidak termasuk. Yang termasuk: produk original sesuai listing, bantuan pilih item via WhatsApp, ambil di toko Badung atau kirim Shopee ke Denpasar, Canggu, Kuta, dan luar Bali. Halaman ini untuk ibu hamil dan new mom yang mencari harga Moell body lotion original untuk kulit yang mudah kering di iklim Bali. Cara beli: klik Beli di Shopee himoonbabykids, lalu cari Moell Body Lotion 185ml. WhatsApp +628511214358 hanya tanya stok toko Badung, bukan keranjang bayar. Ikuti petunjuk kemasan; ruam yang memburuk ke dokter.",
+      en: "Authentic Moell Body Lotion 185ml is the baby body moisturizer we sell at HiMoon Baby & Kids, a retailer in Badung Regency, Bali. We are not a skin clinic and not a factory official store. Catalog listing name: Moell Body Lotion 185ml – Refreshing Moisturizer for Sensitive Baby Skin. Site catalog price Rp76,000, following Shopee himoonbabykids. Promos, stock, and the final price: confirm on Shopee himoonbabykids before paying. The orange Buy on Shopee button opens the himoonbabykids shop — this catalog row still goes to shop home, not an item URL. The 185ml pack and sensitive-skin wording belong to the Moell listing title, not our diagnosis. This is a body lotion, not sunscreen, not a wash, and not a face cream. Honest neighbors: Beeme Bee Gentle Baby Lotion 200ml catalog Rp65,000 and Gently Hydra Soft Body Lotion 150g catalog Rp93,000 — two other brands, not a medical winner. Moell sunscreen 30g catalog Rp79,000 for Bali outdoor time. Shipping is not included. Included: authentic listed goods, WhatsApp help choosing an item, Badung pickup or Shopee ship to Denpasar, Canggu, Kuta, and outside Bali. This page is for pregnant and new moms looking up the original Moell body lotion price for skin that dries easily in Bali’s climate. How to buy: click Buy on Shopee himoonbabykids, then find Moell Body Lotion 185ml. WhatsApp +628511214358 is only for Badung in-store stock, not a payment cart. Follow the pack; a worsening rash needs a doctor.",
+    },
+    content: {
+      id: "Kami meritel lotion yang memang ada di etalase: [Moell Body Lotion 185ml](/shop/perawatan-kulit-bayi/moell-body-lotion-185ml-pelembap-kulit-bayi-sensitif). Halaman ini menjawab harga (katalog Rp76.000), apa yang termasuk, apakah original itu worth it dibanding [Beeme Bee Gentle 200ml](/shop/perawatan-kulit-bayi/beeme-bee-gentle-baby-lotion-200ml-pelembap-bayi) katalog Rp65.000 atau [Gently Hydra Soft 150gr](/shop/perawatan-kulit-bayi/gently-baby-hydra-soft-body-lotion-150gr-skin-barrier) katalog Rp93.000, dan cara Beli di Shopee himoonbabykids — tanpa mengarang URL item, tanpa pemenang dermatitis, dan tanpa janji kulit sembuh. Lanjut ke [katalog perawatan kulit bayi](/shop/perawatan-kulit-bayi), [perawatan kulit bayi sensitif](/blog/perawatan-kulit-bayi-sensitif), [beli sunscreen bayi](/blog/beli-sunscreen-bayi), atau etalase campur di [/shop](/shop).",
+      en: "We retail the lotion that is actually in the shop: [Moell Body Lotion 185ml](/shop/perawatan-kulit-bayi/moell-body-lotion-185ml-pelembap-kulit-bayi-sensitif). This page answers price (catalog Rp76,000), what is included, whether original is worth it versus [Beeme Bee Gentle 200ml](/shop/perawatan-kulit-bayi/beeme-bee-gentle-baby-lotion-200ml-pelembap-bayi) catalog Rp65,000 or [Gently Hydra Soft 150g](/shop/perawatan-kulit-bayi/gently-baby-hydra-soft-body-lotion-150gr-skin-barrier) catalog Rp93,000, and how to Buy on Shopee himoonbabykids — without inventing an item URL, a dermatitis winner, or a healed-skin promise. Continue to the [baby skincare catalog](/shop/perawatan-kulit-bayi), [sensitive baby skin care](/blog/perawatan-kulit-bayi-sensitif), [buy baby sunscreen](/blog/beli-sunscreen-bayi), or the mixed catalog at [/shop](/shop).",
+    },
+    sections: [
+      {
+        heading: {
+          id: "Apa itu, harga katalog, dan isi kemasan",
+          en: "What it is, catalog price, and pack",
+        },
+        body: {
+          id: "Moell body lotion original adalah pelembap tubuh bayi di [katalog perawatan kulit bayi](/shop/perawatan-kulit-bayi), bukan sunscreen, bukan sabun, dan bukan face cream. Nama lengkap listing: Moell Body Lotion 185ml – Pelembap Kulit Bayi Sensitif Aroma Menyegarkan. Harga katalog situs Rp76.000. Ongkir tidak termasuk dan dihitung di checkout Shopee. Isi kemasan 185ml hanya yang muncul di judul listing; takaran dan usia ada di kemasan Moell — kami tidak menebak sendok untuk bayi Anda. Tulisan pelembap kulit bayi sensitif dan aroma menyegarkan milik nama produk merek, bukan klaim medis HiMoon. Promo, stok, dan harga final selalu konfirmasi di Shopee himoonbabykids sebelum bayar. Jika halaman ini dan etalase berbeda, Shopee yang menang. Tombol oranye Beli di Shopee membuka beranda toko himoonbabykids karena baris katalog lotion ini belum punya URL item. Kami toko ritel himoonbabykids di Kabupaten Badung, bukan klaim official store pabrik kecuali Shopee sendiri menampilkannya demikian. Jangan tertukar dengan [Moell Face Cream 40ml](/shop/perawatan-kulit-bayi/moell-face-cream-bayi-40ml-healthy-glow-barrier) katalog Rp80.000 (wajah) atau Moell Soothing & Calming Rub Cream 50gr katalog Rp76.000 (krim gosok, SKU lain meski harganya sama di katalog).",
+          en: "Authentic Moell body lotion is the baby body moisturizer in the [baby skincare catalog](/shop/perawatan-kulit-bayi), not sunscreen, not a wash, and not a face cream. Full listing name: Moell Body Lotion 185ml – Refreshing Moisturizer for Sensitive Baby Skin. Site catalog price Rp76,000. Shipping is not included and is calculated at Shopee checkout. The 185ml pack is only what the listing title shows; serving and age are on the Moell pack — we do not guess spoons for your baby. Sensitive-skin and refreshing-scent wording belongs to the brand product name, not a HiMoon medical claim. Promos, stock, and the final price: confirm on Shopee himoonbabykids before paying. If this page and the shop disagree, Shopee wins. The orange Buy on Shopee button opens the himoonbabykids shop home because this catalog row does not yet have an item URL. We are the himoonbabykids retailer in Badung Regency, not a factory official store unless Shopee itself labels it that way. Do not mix it up with [Moell Face Cream 40ml](/shop/perawatan-kulit-bayi/moell-face-cream-bayi-40ml-healthy-glow-barrier) catalog Rp80,000 (face) or Moell Soothing & Calming Rub Cream 50g catalog Rp76,000 (a rub cream, a different SKU even though the catalog price matches).",
+        },
+      },
+      {
+        heading: {
+          id: "Original / vs Beeme / vs Gently / worth it?",
+          en: "Original / vs Beeme / vs Gently / worth it?",
+        },
+        body: {
+          id: "Original di sini artinya kami meritel listing Moell Body Lotion 185ml yang ada di etalase himoonbabykids, bukan lotion tanpa merek yang di-relabel. Worth it atau tidak tergantung apakah Anda butuh pelembap 185ml dari toko yang bisa dikonfirmasi — plus opsi lihat fisik di Badung — bukan stiker termurah dan bukan janji kulit sembuh. Tidak ada pemenang dermatitis. Tetangga jujur: [Beeme Bee Gentle Baby Lotion 200ml](/shop/perawatan-kulit-bayi/beeme-bee-gentle-baby-lotion-200ml-pelembap-bayi) katalog Rp65.000 (ml lebih besar, merek lain). [Gently Hydra Soft Body Lotion 150gr](/shop/perawatan-kulit-bayi/gently-baby-hydra-soft-body-lotion-150gr-skin-barrier) katalog Rp93.000 (gram, bukan ml). Tiga merek, tiga listing, tanpa panel palsu. Bandingkan isi dan tekstur di kemasan, bukan rating buatan. Metode banding ada di [/metodologi-perbandingan](/metodologi-perbandingan): SKU nyata, iklim Bali, tanpa survei fiktif. Tetangga Moell di etalase yang sama: [Moell Gentle Body Wash 185ml](/shop/perawatan-kulit-bayi/moell-gentle-body-wash-185ml-sabun-bayi-non-sls) katalog Rp72.000 (sabun, bukan lotion) dan [Moell Physical Sunscreen 30gr](/shop/perawatan-kulit-bayi/moell-physical-sunscreen-bayi-anak-30gr-spf) katalog Rp79.000 — itu tabir surya, bukan pengganti lotion. Outdoor Bali tetap ke [beli sunscreen bayi](/blog/beli-sunscreen-bayi). Rutin lengkap: [perawatan kulit bayi sensitif](/blog/perawatan-kulit-bayi-sensitif). [Beeme Honey Lollipop Balm](/shop/perawatan-bibir/beeme-honey-lollipop-balm-pelembap-bibir-bayi) katalog Rp70.000 ada di kategori perawatan bibir. Reaksi yang mengkhawatirkan tetap ke tenaga kesehatan — HiMoon tidak mendiagnosis.",
+          en: "Original here means we retail the Moell Body Lotion 185ml listing that is in the himoonbabykids shop, not an unbranded lotion relabeled. Whether it is worth it depends on whether you want a 185ml moisturizer from a shop you can verify — plus the option to see it in Badung — not the cheapest sticker and not a healed-skin promise. There is no dermatitis winner. Honest neighbors: [Beeme Bee Gentle Baby Lotion 200ml](/shop/perawatan-kulit-bayi/beeme-bee-gentle-baby-lotion-200ml-pelembap-bayi) catalog Rp65,000 (larger ml, another brand). [Gently Hydra Soft Body Lotion 150g](/shop/perawatan-kulit-bayi/gently-baby-hydra-soft-body-lotion-150gr-skin-barrier) catalog Rp93,000 (grams, not ml). Three brands, three listings, no fake panel. Compare pack size and texture, not invented ratings. Comparison method is on [/metodologi-perbandingan](/metodologi-perbandingan): real SKUs, Bali climate, no fictional survey. Same-brand neighbors: [Moell Gentle Body Wash 185ml](/shop/perawatan-kulit-bayi/moell-gentle-body-wash-185ml-sabun-bayi-non-sls) catalog Rp72,000 (a wash, not a lotion) and [Moell Physical Sunscreen 30g](/shop/perawatan-kulit-bayi/moell-physical-sunscreen-bayi-anak-30gr-spf) catalog Rp79,000 — that is sunscreen, not a lotion substitute. Bali outdoor still goes to [buy baby sunscreen](/blog/beli-sunscreen-bayi). Full routine: [sensitive baby skin care](/blog/perawatan-kulit-bayi-sensitif). [Beeme Honey Lollipop Balm](/shop/perawatan-bibir/beeme-honey-lollipop-balm-pelembap-bibir-bayi) catalog Rp70,000 lives in lip care. A worrying reaction still needs a clinician — HiMoon does not diagnose.",
+        },
+      },
+      {
+        heading: {
+          id: "Kulit bayi di iklim Bali — tanpa diagnosis",
+          en: "Baby skin in Bali’s climate — no diagnosis",
+        },
+        body: {
+          id: "Bali panas, lembap, dan UV tinggi. Keringat plus AC bisa membuat kulit terasa kering atau mudah gesek. Itu konteks iklim, bukan diagnosis dermatitis atau alergi. Patch test di area kecil jika Anda baru pertama memakai Moell Body Lotion. Ikuti petunjuk kemasan untuk usia dan cara oles. Sunscreen tetap terpisah: [Moell Physical Sunscreen 30gr](/shop/perawatan-kulit-bayi/moell-physical-sunscreen-bayi-anak-30gr-spf) katalog Rp79.000, dengan langkah beli di [beli sunscreen bayi](/blog/beli-sunscreen-bayi). Jangan tumpuk terlalu banyak produk sekaligus. Jika ruam melepuh, menyebar, atau tidak membaik, ke dokter — kami toko ritel, bukan klinik. Checklist newborn yang lebih lebar ada di [perlengkapan bayi baru lahir](/blog/perlengkapan-bayi-baru-lahir). Etalase campur skincare, popok, dan MPASI ada di [/shop](/shop).",
+          en: "Bali is hot, humid, and high-UV. Sweat plus air-conditioning can make skin feel dry or easy to chafe. That is climate context, not a dermatitis or allergy diagnosis. Patch test on a small area if Moell Body Lotion is new for you. Follow the pack for age and how to apply. Sunscreen stays separate: [Moell Physical Sunscreen 30g](/shop/perawatan-kulit-bayi/moell-physical-sunscreen-bayi-anak-30gr-spf) catalog Rp79,000, with the buy path in [buy baby sunscreen](/blog/beli-sunscreen-bayi). Do not layer too many products at once. If a rash blisters, spreads, or does not improve, see a doctor — we are a retailer, not a clinic. A wider newborn checklist is in [newborn baby essentials](/blog/perlengkapan-bayi-baru-lahir). The mixed skincare, diaper, and MPASI catalog is at [/shop](/shop).",
+        },
+      },
+      {
+        heading: {
+          id: "Cara Beli di Shopee — WhatsApp hanya tanya stok",
+          en: "How to Buy on Shopee — WhatsApp is stock only",
+        },
+        body: {
+          id: "Checkout utama: tombol oranye Beli di Shopee himoonbabykids, lalu cari Moell Body Lotion 185ml agar harga, stok, dan ongkir Badung–Denpasar live. Buka juga kartu PDP [Moell Body Lotion 185ml](/shop/perawatan-kulit-bayi/moell-body-lotion-185ml-pelembap-kulit-bayi-sensitif) atau [katalog perawatan kulit bayi](/shop/perawatan-kulit-bayi) untuk tetangga Beeme Bee Gentle, Gently Hydra Soft, dan sunscreen, atau [/shop](/shop) jika ingin etalase campur skincare, popok, dan MPASI. WhatsApp +628511214358 untuk tanya stok toko fisik Badung sebelum perjalanan jauh — bukan keranjang bayar. Ambil di toko hanya setelah stok dikonfirmasi. Kirim ke luar Bali mengikuti kurir Shopee di checkout. Panduan terkait: [perawatan kulit bayi sensitif](/blog/perawatan-kulit-bayi-sensitif) (rutin) dan [beli sunscreen bayi](/blog/beli-sunscreen-bayi) (tabir surya Moell).",
+          en: "Primary checkout: the orange Buy on Shopee himoonbabykids button, then find Moell Body Lotion 185ml so price, stock, and Badung–Denpasar shipping are live. Also open the [Moell Body Lotion 185ml](/shop/perawatan-kulit-bayi/moell-body-lotion-185ml-pelembap-kulit-bayi-sensitif) PDP or the [baby skincare catalog](/shop/perawatan-kulit-bayi) for neighbors Beeme Bee Gentle, Gently Hydra Soft, and sunscreen, or [/shop](/shop) for the mixed skincare, diaper, and MPASI catalog. WhatsApp +628511214358 to ask Badung in-store stock before a long trip — not a payment cart. Pickup only after stock is confirmed. Ship outside Bali with the Shopee courier at checkout. Related guides: [sensitive baby skin care](/blog/perawatan-kulit-bayi-sensitif) (routine) and [buy baby sunscreen](/blog/beli-sunscreen-bayi) (Moell sunscreen).",
+        },
+      },
+    ],
+    inclusions: {
+      id: [
+        "Moell Body Lotion 185ml original — katalog Rp76.000; Beli di Shopee himoonbabykids (CTA katalog masih beranda toko)",
+        "Tetangga etalase: Beeme Bee Gentle 200ml katalog Rp65.000 (bukan pemenang medis)",
+        "Gently Hydra Soft 150gr katalog Rp93.000 — namakan, bukan diagnosis",
+        "Sunscreen Moell 30gr katalog Rp79.000 untuk outdoor; Face Cream Moell 40ml katalog Rp80.000 (wajah, SKU lain)",
+        "Barang sesuai listing Shopee himoonbabykids; isi 185ml mengikuti judul, bukan takaran yang kami buat",
+        "Checkout Beli di Shopee; WhatsApp tanya stok toko Badung",
+        "Kirim Shopee ke Denpasar–Canggu–luar Bali, atau ambil Badung setelah stok dikonfirmasi",
+      ],
+      en: [
+        "Authentic Moell Body Lotion 185ml — catalog Rp76,000; Buy on Shopee himoonbabykids (catalog CTA still shop home)",
+        "Shop neighbor: Beeme Bee Gentle 200ml catalog Rp65,000 (not a medical winner)",
+        "Gently Hydra Soft 150g catalog Rp93,000 — name it, not a diagnosis",
+        "Moell sunscreen 30g catalog Rp79,000 for outdoor; Moell Face Cream 40ml catalog Rp80,000 (face, a different SKU)",
+        "Goods as listed on Shopee himoonbabykids; 185ml follows the title, not a chart we invent",
+        "Buy on Shopee checkout; WhatsApp for Badung in-store stock",
+        "Shopee ship to Denpasar–Canggu–beyond Bali, or Badung pickup after stock is confirmed",
+      ],
+    },
+    priceNote: {
+      id: "Moell Body Lotion 185ml katalog Rp76.000 di kategori perawatan kulit bayi (tombol oranye ke beranda Shopee himoonbabykids). Beeme Bee Gentle 200ml Rp65.000. Gently Hydra Soft 150gr Rp93.000. Moell sunscreen 30gr Rp79.000. Moell Face Cream 40ml Rp80.000. Ongkir tidak termasuk. Konfirmasi di Shopee himoonbabykids sebelum checkout.",
+      en: "Moell Body Lotion 185ml catalog Rp76,000 in baby skincare (orange button to Shopee himoonbabykids shop home). Beeme Bee Gentle 200ml Rp65,000. Gently Hydra Soft 150g Rp93,000. Moell sunscreen 30g Rp79,000. Moell Face Cream 40ml Rp80,000. Shipping not included. Confirm on Shopee himoonbabykids before checkout.",
+    },
+    faqs: [
+      {
+        question: {
+          id: "Berapa harga Moell body lotion original di HiMoon?",
+          en: "How much is authentic Moell body lotion at HiMoon?",
+        },
+        answer: {
+          id: "Katalog situs Rp76.000 untuk Moell Body Lotion 185ml. Promo dan harga final konfirmasi di Shopee himoonbabykids sebelum bayar. Ongkir dihitung di checkout. Tetangga etalase: Beeme Bee Gentle Rp65.000 dan Gently Hydra Soft Rp93.000.",
+          en: "Site catalog is Rp76,000 for Moell Body Lotion 185ml. Confirm promo and final price on Shopee himoonbabykids before paying. Shipping is calculated at checkout. Shop neighbors: Beeme Bee Gentle Rp65,000 and Gently Hydra Soft Rp93,000.",
+        },
+      },
+      {
+        question: {
+          id: "Moell vs Beeme vs Gently lotion — mana yang worth it?",
+          en: "Moell vs Beeme vs Gently lotion — which is worth it?",
+        },
+        answer: {
+          id: "Tidak ada pemenang medis dan tidak ada diagnosis dermatitis. Moell Body Lotion 185ml katalog Rp76.000. Beeme Bee Gentle 200ml katalog Rp65.000. Gently Hydra Soft 150gr katalog Rp93.000. Bandingkan isi kemasan dan tekstur di rumah. Reaksi parah ke tenaga kesehatan. Metode lengkap di /metodologi-perbandingan.",
+          en: "There is no medical winner and no dermatitis diagnosis. Moell Body Lotion 185ml catalog Rp76,000. Beeme Bee Gentle 200ml catalog Rp65,000. Gently Hydra Soft 150g catalog Rp93,000. Compare pack size and texture at home. A severe reaction needs a clinician. Full method is on /metodologi-perbandingan.",
+        },
+      },
+      {
+        question: {
+          id: "Apakah HiMoon official store Moell?",
+          en: "Is HiMoon the Moell official store?",
+        },
+        answer: {
+          id: "Kami toko ritel himoonbabykids di Kabupaten Badung, bukan klaim official store pabrik kecuali Shopee menampilkannya demikian. Beli di Shopee himoonbabykids, atau tanya stok toko via WhatsApp.",
+          en: "We are the himoonbabykids retail shop in Badung Regency, not a factory official store unless Shopee itself labels it that way. Buy on Shopee himoonbabykids, or WhatsApp for in-store stock.",
+        },
+      },
+      {
+        question: {
+          id: "Bagaimana cara Beli di Shopee dari artikel ini?",
+          en: "How do I Buy on Shopee from this article?",
+        },
+        answer: {
+          id: "Klik tombol oranye Beli di Shopee — itu ke etalase himoonbabykids, lalu cari Moell Body Lotion 185ml. Atau buka /shop/perawatan-kulit-bayi lalu kartu Moell. WhatsApp hanya untuk tanya stok toko Badung, bukan pembayaran.",
+          en: "Click the orange Buy on Shopee button — it opens the himoonbabykids shop, then find Moell Body Lotion 185ml. Or open /shop/perawatan-kulit-bayi then the Moell card. WhatsApp is for Badung stock questions, not payment.",
+        },
+      },
+    ],
+    publishedAt: "2026-12-07",
+    updatedAt: SITE_CONTENT_UPDATED,
+    readTime: 8,
+    image: "/products/moell-body-lotion-185ml-pelembap-kulit-bayi-sensitif.jpg",
+    imageAlt: {
+      id: "Moell Body Lotion original pelembap bayi kulit sensitif di HiMoon Badung dan Shopee",
+      en: "Authentic Moell Body Lotion for sensitive baby skin at HiMoon Badung and Shopee",
+    },
+    shopHref: "/shop/perawatan-kulit-bayi",
+    relatedSlugs: ["perawatan-kulit-bayi-sensitif", "beli-sunscreen-bayi"],
+    emitFaqPageSchema: false,
+    shopeeHref: "https://shopee.co.id/himoonbabykids",
+    featuredProductSlugs: [
+      "moell-body-lotion-185ml-pelembap-kulit-bayi-sensitif",
+      "beeme-bee-gentle-baby-lotion-200ml-pelembap-bayi",
+      "gently-baby-hydra-soft-body-lotion-150gr-skin-barrier",
+    ],
+    cta: {
+      title: {
+        id: "Beli Moell body lotion original di Shopee",
+        en: "Buy authentic Moell body lotion on Shopee",
+      },
+      body: {
+        id: "Satu SKU pelembap Moell Body Lotion 185ml. Harga katalog Rp76.000 — konfirmasi di Shopee himoonbabykids. Tombol oranye ke etalase himoonbabykids, bukan URL item. Beeme Bee Gentle Rp65.000 dan Gently Hydra Soft Rp93.000 adalah tetangga etalase, bukan pemenang medis. WhatsApp hanya untuk tanya stok toko Badung.",
+        en: "One Moell Body Lotion 185ml moisturizer SKU. Catalog price Rp76,000 — confirm on Shopee himoonbabykids. The orange button goes to the himoonbabykids shop, not an item URL. Beeme Bee Gentle Rp65,000 and Gently Hydra Soft Rp93,000 are shop neighbors, not medical winners. WhatsApp is only for Badung in-store stock.",
+      },
+      button: {
+        id: "Lihat katalog skincare bayi",
+        en: "Browse baby skincare",
+      },
+    },
   },
   {
     slug: "tips-memilih-popok-bayi",

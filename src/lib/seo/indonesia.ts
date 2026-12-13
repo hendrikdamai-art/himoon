@@ -31,6 +31,8 @@ export const indonesiaKeywords = [
   "parfum bayi non alkohol",
   "Moell sunscreen bayi",
   "Moell body wash",
+  "Moell body lotion",
+  "harga Moell body lotion original",
   "Gently baby cologne",
   "Gently face cream",
   "Beeme baby lotion",

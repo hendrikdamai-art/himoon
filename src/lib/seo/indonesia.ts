@@ -156,9 +156,10 @@ export const categorySeoKeywords: Record<string, string[]> = {
   ],
   "peralatan-bayi": [
     "peralatan makan bayi",
-    "botol susu bayi",
-    "perlengkapan bayi Bali",
     "saringan MPASI",
+    "tisu bayi Paseo",
+    "perlengkapan bayi Bali",
+    "celemek silikon bayi",
   ],
   "perawatan-bibir": [
     "lip balm bayi",
@@ -171,7 +172,7 @@ export const categoryPageTitles: Record<string, string> = {
   mpasi: "Toko MPASI Bali | Bunda Elia, Milna, Bumboo",
   "perawatan-kulit-bayi": "Skincare Bayi Bali | Moell, Gently, Beeme",
   popok: "Popok Makuku & MamyPoko",
-  "peralatan-bayi": "Peralatan Makan Bayi",
+  "peralatan-bayi": "Peralatan Bayi Bali | Paseo & saringan Rp22.500–Rp29.500",
   "perawatan-bibir": "Perawatan Bibir Bayi",
 };
 
@@ -179,7 +180,8 @@ export const categoryPageHeadings: Record<string, string> = {
   mpasi: "Beli MPASI bayi di Bali: kaldu, bubur, dan snack",
   "perawatan-kulit-bayi": "Beli skincare bayi di Bali: sunscreen, lotion, cologne",
   popok: "Popok Makuku & MamyPoko di toko HiMoon Badung",
-  "peralatan-bayi": "Peralatan makan bayi di toko HiMoon Badung",
+  "peralatan-bayi":
+    "Beli peralatan bayi di Bali: tisu Paseo Rp22.500 & saringan MPASI Rp29.500",
   "perawatan-bibir": "Perawatan bibir bayi di toko HiMoon Badung",
 };
 
@@ -191,7 +193,7 @@ export const categoryPageDescriptions: Record<string, string> = {
   popok:
     "Popok Makuku SAP dan MamyPoko Royal Soft di baby shop Badung. Checkout Shopee himoonbabykids.",
   "peralatan-bayi":
-    "Peralatan makan bayi, celemek, dan tisu di HiMoon Badung. Beli di Shopee himoonbabykids.",
+    "Tisu Paseo Rp22.500 dan saringan MPASI Ceko Rp29.500 di baby shop Badung. Celemek Coconi & tisu Cussons cek Shopee. Checkout himoonbabykids.",
   "perawatan-bibir":
     "Perawatan bibir bayi dan anak di HiMoon Badung. Checkout Shopee himoonbabykids.",
 };

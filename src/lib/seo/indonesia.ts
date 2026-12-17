@@ -164,6 +164,8 @@ export const categorySeoKeywords: Record<string, string[]> = {
     "lip balm bayi",
     "perawatan bibir bayi",
     "pelembap bibir anak",
+    "Beeme Honey Lollipop Balm",
+    "lip balm bayi Bali",
   ],
 };
 
@@ -172,7 +174,7 @@ export const categoryPageTitles: Record<string, string> = {
   "perawatan-kulit-bayi": "Skincare Bayi Bali | Moell, Gently, Beeme",
   popok: "Popok Makuku & MamyPoko",
   "peralatan-bayi": "Peralatan Makan Bayi",
-  "perawatan-bibir": "Perawatan Bibir Bayi",
+  "perawatan-bibir": "Perawatan Bibir Bayi Bali | Beeme Rp70.000",
 };
 
 export const categoryPageHeadings: Record<string, string> = {
@@ -180,7 +182,7 @@ export const categoryPageHeadings: Record<string, string> = {
   "perawatan-kulit-bayi": "Beli skincare bayi di Bali: sunscreen, lotion, cologne",
   popok: "Popok Makuku & MamyPoko di toko HiMoon Badung",
   "peralatan-bayi": "Peralatan makan bayi di toko HiMoon Badung",
-  "perawatan-bibir": "Perawatan bibir bayi di toko HiMoon Badung",
+  "perawatan-bibir": "Beli perawatan bibir bayi di Bali: Beeme Honey Lollipop Balm Rp70.000",
 };
 
 export const categoryPageDescriptions: Record<string, string> = {
@@ -193,7 +195,7 @@ export const categoryPageDescriptions: Record<string, string> = {
   "peralatan-bayi":
     "Peralatan makan bayi, celemek, dan tisu di HiMoon Badung. Beli di Shopee himoonbabykids.",
   "perawatan-bibir":
-    "Perawatan bibir bayi dan anak di HiMoon Badung. Checkout Shopee himoonbabykids.",
+    "Beli pelembap bibir bayi Beeme Honey Lollipop Balm Rp70.000 di HiMoon Abianbase/Mengwi, Kab. Badung. Ambil di toko atau kirim Shopee himoonbabykids.",
 };
 
 export function moneyPageLabel(href: string): string {

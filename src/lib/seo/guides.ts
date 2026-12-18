@@ -13,6 +13,8 @@ const SHOPEE_IMG = {
     "https://down-id.img.susercontent.com/file/id-11134207-81ztn-mqd90g1x9bm50f",
   bibir:
     "https://down-id.img.susercontent.com/file/id-11134207-81zto-mqcsszbnocgc57",
+  kecap:
+    "https://down-id.img.susercontent.com/file/id-11134207-81zte-muregchw8r9mc6",
 } as const;
 
 export const guides: BlogPost[] = [
@@ -294,8 +296,8 @@ export const guides: BlogPost[] = [
       en: "Parents searching for an MPASI shop in Bali usually need complementary-food nutrition and safe feeding tools. HiMoon Baby & Kids in Badung Regency sells Bunda Elia BB Booster Rice MPASI at Rp55,000 catalog and a stainless MPASI strainer around Rp29,500, following Shopee himoonbabykids. Complementary feeding usually starts around 6 months when a baby can sit and shows interest; begin with smooth textures, tiny portions, and one new food every few days. We are not a nutrition clinic; follow IDAI or your clinician. Shop in-store, on WhatsApp, or Shopee for delivery across Denpasar and Indonesia. Compare with specialist bulk-ingredient MPASI stores if you need that range; HiMoon’s edge is MPASI plus diapers and skincare in one Shopee shop.",
     },
     content: {
-      id: "Kompetitor lokal seperti MPASI Store Bali fokus bahan dan alat masak. HiMoon menempati celah: nutrisi Bunda Elia, peralatan, plus kebutuhan bayi lain yang sama-sama bisa di-checkout Shopee.",
-      en: "Local competitors such as MPASI Store Bali focus on ingredients and cookware. HiMoon occupies the mix of Bunda Elia nutrition, tools, and other baby needs on one Shopee checkout.",
+      id: "Kompetitor lokal seperti MPASI Store Bali fokus bahan dan alat masak. HiMoon menempati celah: nutrisi Bunda Elia, peralatan, plus kebutuhan bayi lain yang sama-sama bisa di-checkout Shopee. Harga SKU kecap saus: [harga Bunda Elia kecap saus original](/blog/harga-bunda-elia-kecap-saus-original).",
+      en: "Local competitors such as MPASI Store Bali focus on ingredients and cookware. HiMoon occupies the mix of Bunda Elia nutrition, tools, and other baby needs on one Shopee checkout. Soy-sauce SKU price: [authentic Bunda Elia kecap saus price](/blog/harga-bunda-elia-kecap-saus-original).",
     },
     sections: [
       {
@@ -314,8 +316,8 @@ export const guides: BlogPost[] = [
           en: "Pricing",
         },
         body: {
-          id: "Katalog: MPASI Bunda Elia BB Booster Rice Rp55.000; saringan MPASI stainless Rp29.500. Mom Uung / ASI booster sesuai stok Shopee, harga live di listing.",
-          en: "Catalog: Bunda Elia BB Booster Rice Rp55,000; stainless MPASI strainer Rp29,500. Mom Uung / ASI booster follows Shopee stock and live listing price.",
+          id: "Katalog: MPASI Bunda Elia BB Booster Rice Rp55.000; saringan MPASI stainless Rp29.500. Kaldu, fat oil, santan, dan kecap saus Bunda Elia: konfirmasi di Shopee himoonbabykids (baris katalog tidak memuat angka). Harga SKU kecap: [harga Bunda Elia kecap saus original](/blog/harga-bunda-elia-kecap-saus-original). Mom Uung / ASI booster sesuai stok Shopee, harga live di listing.",
+          en: "Catalog: Bunda Elia BB Booster Rice Rp55,000; stainless MPASI strainer Rp29,500. Bunda Elia kaldu, fat oil, coconut-milk powder, and soy sauce: confirm on Shopee himoonbabykids (catalog rows have no number). Soy-sauce SKU price: [authentic Bunda Elia kecap saus price](/blog/harga-bunda-elia-kecap-saus-original). Mom Uung / ASI booster follows Shopee stock and live listing price.",
         },
       },
       {
@@ -399,9 +401,9 @@ export const guides: BlogPost[] = [
     },
     shopHref: "/shop/mpasi",
     relatedSlugs: [
+      "harga-bunda-elia-kecap-saus-original",
       "panduan-mpasi-6-bulan",
       "perlengkapan-bayi-baru-lahir",
-      "beli-sunscreen-bayi",
     ],
   },
   {
@@ -454,8 +456,8 @@ export const guides: BlogPost[] = [
           en: "Bunda Elia nutrition",
         },
         body: {
-          id: "Jika Anda memilih produk Bunda Elia, ikuti takaran di kemasan. HiMoon meritel produk tersebut; kami tidak meracik MPASI custom.",
-          en: "If you choose Bunda Elia, follow the pack directions. HiMoon retails that product; we do not mix custom MPASI.",
+          id: "Jika Anda memilih produk Bunda Elia, ikuti takaran di kemasan. HiMoon meritel BB Booster Rice (katalog Rp55.000), plus kaldu, fat oil, santan, dan [kecap saus MPASI](/shop/mpasi/bumbu-bunda-elia-kecap-saus-non-msg-kecap-saus-mpasi-kecap-saus-anak-kecap-saus-) sesuai listing. Harga kecap: [harga Bunda Elia kecap saus original](/blog/harga-bunda-elia-kecap-saus-original) — konfirmasi di Shopee himoonbabykids. Kami tidak meracik MPASI custom dan tidak menjanjikan naik berat badan.",
+          en: "If you choose Bunda Elia, follow the pack directions. HiMoon retails BB Booster Rice (catalog Rp55,000), plus kaldu, fat oil, santan, and [MPASI soy sauce](/shop/mpasi/bumbu-bunda-elia-kecap-saus-non-msg-kecap-saus-mpasi-kecap-saus-anak-kecap-saus-) as listed. Kecap price: [authentic Bunda Elia kecap saus price](/blog/harga-bunda-elia-kecap-saus-original) — confirm on Shopee himoonbabykids. We do not mix custom MPASI and we do not promise weight gain.",
         },
       },
     ],
@@ -528,7 +530,7 @@ export const guides: BlogPost[] = [
       en: "Baby MPASI tools at HiMoon Bali",
     },
     shopHref: "/shop/mpasi",
-    relatedSlugs: ["toko-mpasi-bali", "perlengkapan-bayi-baru-lahir"],
+    relatedSlugs: ["harga-bunda-elia-kecap-saus-original", "toko-mpasi-bali", "perlengkapan-bayi-baru-lahir"],
   },
   {
     slug: "perawatan-kulit-bayi-sensitif",
@@ -878,6 +880,170 @@ export const guides: BlogPost[] = [
     },
     shopHref: "/shop/popok",
     relatedSlugs: ["tips-memilih-popok-bayi", "perlengkapan-bayi-baru-lahir"],
+  },
+  {
+    slug: "harga-bunda-elia-kecap-saus-original",
+    phase: "month1",
+    query: {
+      id: "harga Bunda Elia kecap saus original",
+      en: "Bunda Elia kecap saus original price",
+    },
+    title: {
+      id: "Harga Bunda Elia kecap saus original — kecap saus MPASI 6 bulan Badung & Shopee",
+      en: "Bunda Elia kecap saus original price — MPASI soy sauce 6 months in Badung & Shopee",
+    },
+    excerpt: {
+      id: "Harga Bunda Elia kecap saus original di HiMoon Badung: konfirmasi di Shopee himoonbabykids (katalog situs tidak memuat angka). Bandingkan jujur dengan BB Booster Rice katalog Rp55.000, lalu Beli di Shopee ke listing kecap saus MPASI 6 bulan.",
+      en: "Authentic Bunda Elia kecap saus price at HiMoon Badung: confirm on Shopee himoonbabykids (the site catalog has no number). Honest neighbor: BB Booster Rice catalog Rp55,000. Then Buy on Shopee on the MPASI soy-sauce listing.",
+    },
+    speakable: {
+      id: "Bunda Elia kecap saus original adalah kecap saus MPASI yang kami jual di HiMoon Baby & Kids, toko ritel di Kabupaten Badung, Bali. Nama listing: Bumbu Bunda Elia Kecap Saus Non MSG / Kecap Saus MPASI / Kecap Saus Anak / Kecap Saus Bayi / Kecap Saus Halal. Kata non MSG dan halal milik judul Shopee, bukan klaim medis kami. Harga: konfirmasi di Shopee himoonbabykids. Katalog situs tidak memuat angka, jadi kami tidak menulis IDR. Tombol oranye Beli di Shopee membuka listing item. Ini kecap saus, bukan beras, kaldu, santan, atau ASI booster. Tetangga jujur: BB Booster Rice katalog Rp55.000. Kaldu, fat oil, dan santan: konfirmasi di Shopee himoonbabykids. Saringan MPASI katalog Rp29.500. Ongkir tidak termasuk. Yang termasuk: barang original, bantuan WhatsApp, ambil Badung atau kirim Shopee ke Denpasar. Untuk ibu hamil dan new mom yang mencari harga Bunda Elia kecap saus original untuk MPASI sekitar 6 bulan. Cara beli: Beli di Shopee himoonbabykids. WhatsApp +628511214358 hanya tanya stok toko, bukan bayar. Ikuti kemasan; reaksi mengkhawatirkan ke dokter anak.",
+      en: "Authentic Bunda Elia kecap saus is the MPASI soy sauce we sell at HiMoon Baby & Kids, a retailer in Badung Regency, Bali. Listing name: Bumbu Bunda Elia Kecap Saus Non MSG / Kecap Saus MPASI / Kecap Saus Anak / Kecap Saus Bayi / Kecap Saus Halal. Non MSG and halal wording belongs to the Shopee title, not our medical claim. Price: confirm on Shopee himoonbabykids. The site catalog has no number, so we do not print IDR. The orange Buy on Shopee button opens the item listing. This is soy sauce, not rice, broth, coconut milk, or an ASI booster. Honest neighbor: BB Booster Rice catalog Rp55,000. Kaldu, fat oil, and santan: confirm on Shopee himoonbabykids. MPASI strainer catalog Rp29,500. Shipping is not included. Included: authentic goods, WhatsApp help, Badung pickup or Shopee ship to Denpasar. For pregnant and new moms looking up the original Bunda Elia kecap saus price for complementary feeding around 6 months. How to buy: Buy on Shopee himoonbabykids. WhatsApp +628511214358 is stock only, not payment. Follow the pack; a worrying reaction needs a pediatrician.",
+    },
+    content: {
+      id: "Kami meritel kecap saus MPASI yang memang ada di etalase: [Bunda Elia kecap saus](/shop/mpasi/bumbu-bunda-elia-kecap-saus-non-msg-kecap-saus-mpasi-kecap-saus-anak-kecap-saus-). Halaman ini menjawab harga (konfirmasi di Shopee himoonbabykids), apa yang termasuk, apakah original itu worth it dibanding [BB Booster Rice](/shop/mpasi/bumbu-bunda-elia-bb-booster-rice-mpasi-beras) katalog Rp55.000 atau tetangga kaldu / santan / fat oil, dan cara Beli di Shopee ke listing item — tanpa mengarang angka, klaim diet medis, atau janji naik berat badan. Lanjut ke [katalog MPASI](/shop/mpasi), [toko MPASI Bali](/blog/toko-mpasi-bali), [panduan MPASI 6 bulan](/blog/panduan-mpasi-6-bulan), atau etalase campur di [/shop](/shop).",
+      en: "We retail the MPASI soy sauce that is actually in the shop: [Bunda Elia kecap saus](/shop/mpasi/bumbu-bunda-elia-kecap-saus-non-msg-kecap-saus-mpasi-kecap-saus-anak-kecap-saus-). This page answers price (confirm on Shopee himoonbabykids), what is included, whether original is worth it versus [BB Booster Rice](/shop/mpasi/bumbu-bunda-elia-bb-booster-rice-mpasi-beras) catalog Rp55,000 or neighbor kaldu / santan / fat oil, and how to Buy on Shopee on the item listing — without inventing a number, a medical-diet claim, or a weight-gain promise. Continue to the [MPASI catalog](/shop/mpasi), [Bali MPASI shop](/blog/toko-mpasi-bali), [6-month MPASI guide](/blog/panduan-mpasi-6-bulan), or the mixed catalog at [/shop](/shop).",
+    },
+    sections: [
+      {
+        heading: {
+          id: "Apa itu, harga katalog, dan isi kemasan",
+          en: "What it is, catalog price, and pack",
+        },
+        body: {
+          id: "Bunda Elia kecap saus original adalah kecap saus MPASI di [katalog MPASI](/shop/mpasi), bukan beras MPASI, bukan kaldu, bukan santan, bukan minyak fat oil, dan bukan ASI booster. Nama lengkap listing: Bumbu Bunda Elia Kecap Saus Non MSG / Kecap Saus MPASI / Kecap Saus Anak / Kecap Saus Bayi / Kecap Saus Halal. Harga: konfirmasi di Shopee himoonbabykids. Baris katalog situs tidak memuat angka, jadi kami tidak menulis IDR di sini. Ongkir tidak termasuk dan dihitung di checkout Shopee. Isi, mililiter, dan varian hanya yang muncul di judul plus pilihan listing; takaran usia ada di kemasan Bunda Elia — kami tidak menebak sendok untuk bayi Anda. Tulisan non MSG dan halal milik nama produk merek di Shopee, bukan diagnosis atau sertifikat tambahan yang kami terbitkan. Promo, stok, dan harga final selalu konfirmasi di Shopee himoonbabykids sebelum bayar. Jika halaman ini dan etalase berbeda, Shopee yang menang. Kami toko ritel himoonbabykids di Kabupaten Badung, bukan klaim official store pabrik kecuali Shopee sendiri menampilkannya demikian.",
+          en: "Authentic Bunda Elia kecap saus is the MPASI soy sauce in the [MPASI catalog](/shop/mpasi), not MPASI rice, not broth, not coconut-milk powder, not fat oil, and not an ASI booster. Full listing name: Bumbu Bunda Elia Kecap Saus Non MSG / Kecap Saus MPASI / Kecap Saus Anak / Kecap Saus Bayi / Kecap Saus Halal. Price: confirm on Shopee himoonbabykids. The site catalog row has no number, so we do not print IDR here. Shipping is not included and is calculated at Shopee checkout. Pack contents are only what the title plus listing options show; serving age is on the Bunda Elia pack — we do not guess spoons for your baby. Non MSG and halal wording belongs to the brand product name on Shopee, not a diagnosis or extra certificate we publish. Promos, stock, and the final price: confirm on Shopee himoonbabykids before paying. If this page and the shop disagree, Shopee wins. We are the himoonbabykids retailer in Badung Regency, not a factory official store unless Shopee itself labels it that way.",
+        },
+      },
+      {
+        heading: {
+          id: "Original / vs BB Booster Rice / vs kaldu & santan / worth it?",
+          en: "Original / vs BB Booster Rice / vs kaldu & santan / worth it?",
+        },
+        body: {
+          id: "Original di sini artinya kami meritel listing kecap saus Bunda Elia yang ada di etalase himoonbabykids, bukan kecap tanpa merek yang di-relabel. Worth it atau tidak tergantung apakah Anda butuh kecap saus MPASI 6 bulan dari toko yang bisa dikonfirmasi — plus opsi lihat fisik di Badung — bukan stiker termurah dan bukan janji non MSG medis atau naik berat badan. Kata non MSG dan halal di judul adalah kata listing Shopee, bukan klaim tambahan HiMoon. Tetangga jujur: [Bunda Elia BB Booster Rice](/shop/mpasi/bumbu-bunda-elia-bb-booster-rice-mpasi-beras) katalog Rp55.000 (judul listing: beras MPASI Beef Steak / Salmon / Chicken). Itu karbohidrat dasar; kecap di halaman ini adalah kecap saus. [Kaldu Bunda Elia](/shop/mpasi/bumbu-bunda-elia-bpom-kaldu-mpasi-kaldu-anak-kaldu-bayi-non-gula-garam-kaldu-non), [fat oil](/shop/mpasi/bumbu-bunda-elia-chicken-fat-oil-beef-fat-oil-minyak-mpasi-bb-booster-mpasi-lema), dan [santan](/shop/mpasi/bumbu-bunda-elia-coconut-milk-powder-santan-mpasi-santan-anak-bb-booster-mpasi-s) ada di etalase yang sama dengan URL item — namakan di keranjang, jangan tebak IDR; konfirmasi di Shopee himoonbabykids. Bandingkan dengan toko MPASI spesialis bahan curah di Bali: mereka unggul di kiloan, kami unggul di SKU brand plus popok dan skincare di satu Shopee shop. Metode banding ada di [/metodologi-perbandingan](/metodologi-perbandingan): SKU nyata, iklim Bali, tanpa panel palsu. Reaksi yang mengkhawatirkan tetap ke tenaga kesehatan — HiMoon tidak mendiagnosis.",
+          en: "Original here means we retail the Bunda Elia kecap saus listing that is in the himoonbabykids shop, not an unbranded sauce relabeled. Whether it is worth it depends on whether you want 6-month MPASI soy sauce from a shop you can verify — plus the option to see it in Badung — not the cheapest sticker and not a medical non-MSG or weight-gain promise. Non MSG and halal wording in the title is Shopee listing copy, not an extra HiMoon claim. Honest neighbor: [Bunda Elia BB Booster Rice](/shop/mpasi/bumbu-bunda-elia-bb-booster-rice-mpasi-beras) catalog Rp55,000 (listing title: MPASI rice Beef Steak / Salmon / Chicken). That is a carb base; kecap on this page is soy sauce. [Bunda Elia kaldu](/shop/mpasi/bumbu-bunda-elia-bpom-kaldu-mpasi-kaldu-anak-kaldu-bayi-non-gula-garam-kaldu-non), [fat oil](/shop/mpasi/bumbu-bunda-elia-chicken-fat-oil-beef-fat-oil-minyak-mpasi-bb-booster-mpasi-lema), and [santan](/shop/mpasi/bumbu-bunda-elia-coconut-milk-powder-santan-mpasi-santan-anak-bb-booster-mpasi-s) sit in the same aisle with item URLs — name them in the cart, do not guess IDR; confirm on Shopee himoonbabykids. Compare with Bali bulk-ingredient MPASI stores: they win on kilos, we win on a branded SKU plus diapers and skincare in one Shopee shop. Comparison method is on [/metodologi-perbandingan](/metodologi-perbandingan): real SKUs, Bali climate, no fake panel. A worrying reaction still needs a clinician — HiMoon does not diagnose.",
+        },
+      },
+      {
+        heading: {
+          id: "MPASI 6 bulan — tanpa diagnosis gizi",
+          en: "6-month MPASI — no nutrition diagnosis",
+        },
+        body: {
+          id: "MPASI umumnya dimulai sekitar usia 6 bulan saat bayi bisa duduk dengan bantuan dan menunjukkan minat makan. Itu informasi umum, bukan diagnosis kesiapan anak Anda. Ikuti tanda kesiapan, takaran di kemasan Bunda Elia, dan tenaga kesehatan. Langkah praktis ada di [panduan MPASI 6 bulan](/blog/panduan-mpasi-6-bulan). Peta toko: [toko MPASI Bali](/blog/toko-mpasi-bali). Peralatan yang sering dibeli bersamaan: [saringan MPASI stainless](/shop/peralatan-bayi/saringan-mpasi-ceko-stainless-steel-bpa-free) di [peralatan bayi](/shop/peralatan-bayi), katalog Rp29.500. Anda tidak wajib beli blender di hari pertama. Kecap saus bukan pengganti ASI; MPASI mendampingi, bukan otomatis mengganti. Judul listing Shopee menyebut non MSG dan halal — itu kata listing merek, bukan janji HiMoon. Jika muncul reaksi yang mengkhawatirkan, hentikan makanan pemicu dan hubungi tenaga kesehatan — HiMoon tidak mendiagnosis alergi, tidak menjanjikan volume ASI, dan tidak menjanjikan naik berat badan.",
+          en: "Complementary feeding usually starts around 6 months when a baby can sit with support and shows interest in food. That is general information, not a readiness diagnosis for your child. Follow readiness signs, Bunda Elia pack directions, and your clinician. Practical steps are in the [6-month MPASI guide](/blog/panduan-mpasi-6-bulan). Store map: [Bali MPASI shop](/blog/toko-mpasi-bali). A tool often bought alongside: the [stainless MPASI strainer](/shop/peralatan-bayi/saringan-mpasi-ceko-stainless-steel-bpa-free) on [baby equipment](/shop/peralatan-bayi), catalog Rp29,500. You do not need a blender on day one. Soy sauce is not a breast-milk substitute; MPASI complements, it does not automatically replace. The Shopee listing title mentions non MSG and halal — that is brand listing wording, not a HiMoon promise. If a worrying reaction appears, stop the suspected food and contact a clinician — HiMoon does not diagnose allergies, does not promise ASI volume, and does not promise weight gain.",
+        },
+      },
+      {
+        heading: {
+          id: "Cara Beli di Shopee — WhatsApp hanya tanya stok",
+          en: "How to Buy on Shopee — WhatsApp is stock only",
+        },
+        body: {
+          id: "Checkout utama: tombol oranye Beli di Shopee ke listing item kecap saus Bunda Elia di toko himoonbabykids agar harga, stok, dan ongkir Badung–Denpasar live. Buka juga kartu PDP [Bunda Elia kecap saus](/shop/mpasi/bumbu-bunda-elia-kecap-saus-non-msg-kecap-saus-mpasi-kecap-saus-anak-kecap-saus-) atau [katalog MPASI](/shop/mpasi) untuk tetangga BB Booster Rice, kaldu, fat oil, dan santan, atau [/shop](/shop) jika ingin etalase campur MPASI, popok, dan skincare. WhatsApp +628511214358 untuk tanya stok toko fisik Badung sebelum perjalanan jauh — bukan keranjang bayar. Ambil di toko hanya setelah stok dikonfirmasi. Kirim ke luar Bali mengikuti kurir Shopee di checkout. Panduan terkait: [toko MPASI Bali](/blog/toko-mpasi-bali) (peta cluster) dan [panduan MPASI 6 bulan](/blog/panduan-mpasi-6-bulan) (urutan mulai makan).",
+          en: "Primary checkout: the orange Buy on Shopee button to the Bunda Elia kecap saus item listing in the himoonbabykids shop so price, stock, and Badung–Denpasar shipping are live. Also open the [Bunda Elia kecap saus](/shop/mpasi/bumbu-bunda-elia-kecap-saus-non-msg-kecap-saus-mpasi-kecap-saus-anak-kecap-saus-) PDP or the [MPASI catalog](/shop/mpasi) for neighbors BB Booster Rice, kaldu, fat oil, and santan, or [/shop](/shop) for the mixed MPASI, diaper, and skincare catalog. WhatsApp +628511214358 to ask Badung in-store stock before a long trip — not a payment cart. Pickup only after stock is confirmed. Ship outside Bali with the Shopee courier at checkout. Related guides: [Bali MPASI shop](/blog/toko-mpasi-bali) (cluster map) and [6-month MPASI guide](/blog/panduan-mpasi-6-bulan) (start-solids sequence).",
+        },
+      },
+    ],
+    inclusions: {
+      id: [
+        "Bunda Elia kecap saus original (kecap saus MPASI sesuai listing) — Beli di Shopee ke URL item; konfirmasi di Shopee himoonbabykids",
+        "Tetangga etalase: BB Booster Rice (katalog Rp55.000; CTA kartu masih beranda toko)",
+        "Kaldu, fat oil, santan Bunda Elia — namakan, konfirmasi di Shopee himoonbabykids (tanpa angka tebakan)",
+        "Saringan MPASI stainless di peralatan bayi (katalog Rp29.500)",
+        "Barang sesuai listing Shopee himoonbabykids; isi mengikuti judul, bukan takaran atau klaim non MSG yang kami buat",
+        "Checkout Beli di Shopee; WhatsApp tanya stok toko Badung",
+        "Kirim Shopee ke Denpasar–Canggu–luar Bali, atau ambil Badung setelah stok dikonfirmasi",
+      ],
+      en: [
+        "Authentic Bunda Elia kecap saus (MPASI soy sauce as listed) — Buy on Shopee on the item URL; confirm price on Shopee himoonbabykids",
+        "Shop neighbor: BB Booster Rice (catalog Rp55,000; card CTA still shop home)",
+        "Kaldu, fat oil, santan — name them, confirm on Shopee himoonbabykids (no guessed numbers)",
+        "Stainless MPASI strainer in baby equipment (catalog Rp29,500)",
+        "Goods as listed on Shopee himoonbabykids; pack follows the title, not a chart or non-MSG claim we invent",
+        "Buy on Shopee checkout; WhatsApp for Badung in-store stock",
+        "Shopee ship to Denpasar–Canggu–beyond Bali, or Badung pickup after stock is confirmed",
+      ],
+    },
+    priceNote: {
+      id: "Bunda Elia kecap saus: konfirmasi di Shopee himoonbabykids (baris katalog situs tidak memuat angka; tombol oranye ke listing item). BB Booster Rice katalog Rp55.000 di kategori MPASI (CTA kartu masih beranda toko). Kaldu, fat oil, dan santan Bunda Elia: konfirmasi di Shopee himoonbabykids. Saringan MPASI Rp29.500 di peralatan bayi. Ongkir tidak termasuk. Konfirmasi di Shopee himoonbabykids sebelum checkout.",
+      en: "Bunda Elia kecap saus: confirm on Shopee himoonbabykids (the site catalog row has no number; the orange button goes to the item listing). BB Booster Rice catalog Rp55,000 in the MPASI category (card CTA still shop home). Kaldu, fat oil, and santan: confirm on Shopee himoonbabykids. MPASI strainer Rp29,500 in equipment. Shipping not included. Confirm on Shopee himoonbabykids before checkout.",
+    },
+    faqs: [
+      {
+        question: {
+          id: "Berapa harga Bunda Elia kecap saus original di HiMoon?",
+          en: "How much is authentic Bunda Elia kecap saus at HiMoon?",
+        },
+        answer: {
+          id: "Kami tidak menulis angka di halaman ini. Baris katalog situs untuk kecap saus Bunda Elia tidak memuat IDR, jadi konfirmasi di Shopee himoonbabykids sebelum bayar. Ongkir dihitung di checkout. Tetangga etalase BB Booster Rice katalog Rp55.000.",
+          en: "We do not print a number on this page. The site catalog row for Bunda Elia kecap saus has no IDR, so confirm on Shopee himoonbabykids before paying. Shipping is calculated at checkout. Shop neighbor BB Booster Rice is catalog Rp55,000.",
+        },
+      },
+      {
+        question: {
+          id: "Kecap saus vs BB Booster Rice vs kaldu — mana yang worth it?",
+          en: "Kecap saus vs BB Booster Rice vs kaldu — which is worth it?",
+        },
+        answer: {
+          id: "Tidak ada pemenang medis dan tidak ada janji volume ASI atau naik berat badan. Kecap saus Bunda Elia (harga konfirmasi di Shopee) adalah kecap saus MPASI. BB Booster Rice katalog Rp55.000 adalah beras MPASI. Kaldu, fat oil, dan santan ada di etalase yang sama; konfirmasi di Shopee himoonbabykids. Ikuti kemasan, reaksi parah ke tenaga kesehatan. Metode lengkap di /metodologi-perbandingan.",
+          en: "There is no medical winner and no promised ASI volume or weight gain. Bunda Elia kecap saus (confirm price on Shopee) is MPASI soy sauce. BB Booster Rice catalog Rp55,000 is MPASI rice. Kaldu, fat oil, and santan are in the same shop; confirm on Shopee himoonbabykids. Follow the pack; a severe reaction needs a clinician. Full method is on /metodologi-perbandingan.",
+        },
+      },
+      {
+        question: {
+          id: "Apakah HiMoon official store Bunda Elia?",
+          en: "Is HiMoon the Bunda Elia official store?",
+        },
+        answer: {
+          id: "Kami toko ritel himoonbabykids di Kabupaten Badung, bukan klaim official store pabrik kecuali Shopee menampilkannya demikian. Beli di Shopee ke listing kecap saus Bunda Elia, atau tanya stok toko via WhatsApp.",
+          en: "We are the himoonbabykids retail shop in Badung Regency, not a factory official store unless Shopee itself labels it that way. Buy on Shopee on the Bunda Elia kecap saus listing, or WhatsApp for in-store stock.",
+        },
+      },
+      {
+        question: {
+          id: "Bagaimana cara Beli di Shopee dari artikel ini?",
+          en: "How do I Buy on Shopee from this article?",
+        },
+        answer: {
+          id: "Klik tombol oranye Beli di Shopee — itu ke listing item kecap saus Bunda Elia di toko himoonbabykids. Atau buka /shop/mpasi lalu kartu kecap saus. WhatsApp hanya untuk tanya stok toko Badung, bukan pembayaran.",
+          en: "Click the orange Buy on Shopee button — it opens the Bunda Elia kecap saus item listing in the himoonbabykids shop. Or open /shop/mpasi then the kecap saus card. WhatsApp is for Badung stock questions, not payment.",
+        },
+      },
+    ],
+    publishedAt: "2026-12-14",
+    updatedAt: SITE_CONTENT_UPDATED,
+    readTime: 8,
+    image: SHOPEE_IMG.kecap,
+    imageAlt: {
+      id: "Bunda Elia kecap saus original MPASI di HiMoon Badung dan Shopee",
+      en: "Authentic Bunda Elia kecap saus MPASI at HiMoon Badung and Shopee",
+    },
+    shopHref: "/shop/mpasi",
+    relatedSlugs: ["toko-mpasi-bali", "panduan-mpasi-6-bulan"],
+    emitFaqPageSchema: false,
+    shopeeHref:
+      "https://shopee.co.id/Bumbu-Bunda-Elia-Kecap-Saus-Non-MSG-Kecap-Saus-MPASI-Kecap-Saus-Anak-Kecap-Saus-Bayi-Kecap-Saus-Halal-i.1869688077.49269042218",
+    featuredProductSlugs: [
+      "bumbu-bunda-elia-kecap-saus-non-msg-kecap-saus-mpasi-kecap-saus-anak-kecap-saus-",
+      "bumbu-bunda-elia-bb-booster-rice-mpasi-beras",
+      "bumbu-bunda-elia-bpom-kaldu-mpasi-kaldu-anak-kaldu-bayi-non-gula-garam-kaldu-non",
+    ],
+    cta: {
+      title: {
+        id: "Beli Bunda Elia kecap saus original di Shopee",
+        en: "Buy authentic Bunda Elia kecap saus on Shopee",
+      },
+      body: {
+        id: "Satu SKU kecap saus MPASI Bunda Elia. Harga tidak kami tebak di halaman ini — konfirmasi di Shopee himoonbabykids. Tombol oranye ke listing item, bukan beranda toko. BB Booster Rice Rp55.000 adalah tetangga etalase, bukan pemenang medis. WhatsApp hanya untuk tanya stok toko Badung.",
+        en: "One Bunda Elia MPASI soy-sauce SKU. We do not guess a price on this page — confirm on Shopee himoonbabykids. The orange button goes to the item listing, not the shop home. BB Booster Rice Rp55,000 is a shop neighbor, not a medical winner. WhatsApp is only for Badung in-store stock.",
+      },
+      button: {
+        id: "Lihat katalog MPASI",
+        en: "Browse MPASI catalog",
+      },
+    },
   },
   {
     slug: "asi-booster-ibu-menyusui",

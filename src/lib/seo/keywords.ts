@@ -36,6 +36,12 @@ export const keywordStrategy = {
       path: "/blog/toko-mpasi-bali",
     },
     {
+      query: "harga Bunda Elia kecap saus original",
+      intent: "commercial",
+      why: "P0 MPASI cluster SKU; catalog row is Rp0 so copy points to live Shopee himoonbabykids item URL.",
+      path: "/blog/harga-bunda-elia-kecap-saus-original",
+    },
+    {
       query: "Makuku vs MamyPoko",
       intent: "comparison",
       why: "High-intent diaper research; both brands are in the HiMoon catalog.",

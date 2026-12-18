@@ -35,6 +35,8 @@ export const indonesiaKeywords = [
   "Gently face cream",
   "Beeme baby lotion",
   "Bumbu Bunda Elia MPASI",
+  "harga Bunda Elia kecap saus original",
+  "Bunda Elia kecap saus MPASI",
   "perlengkapan bayi baru lahir",
   "perlengkapan bayi anak",
   "peralatan bayi",

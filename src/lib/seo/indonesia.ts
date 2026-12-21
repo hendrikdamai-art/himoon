@@ -38,6 +38,9 @@ export const indonesiaKeywords = [
   "perlengkapan bayi baru lahir",
   "perlengkapan bayi anak",
   "peralatan bayi",
+  "saringan MPASI",
+  "saringan MPASI Ceko",
+  "peralatan MPASI Bali",
   "perawatan bibir bayi",
   "toko bayi online Indonesia",
   "penjual terpercaya Shopee Bali",
@@ -159,6 +162,8 @@ export const categorySeoKeywords: Record<string, string[]> = {
     "botol susu bayi",
     "perlengkapan bayi Bali",
     "saringan MPASI",
+    "saringan MPASI Ceko",
+    "peralatan MPASI Bali",
   ],
   "perawatan-bibir": [
     "lip balm bayi",

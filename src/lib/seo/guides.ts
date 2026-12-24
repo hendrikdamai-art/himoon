@@ -7,6 +7,8 @@ const SHOPEE_IMG = {
     "https://down-id.img.susercontent.com/file/id-11134207-81ztf-mq4ujguquhvye8",
   mpasi:
     "https://down-id.img.susercontent.com/file/id-11134207-81zth-mqbv48ncikg192",
+  santan:
+    "https://down-id.img.susercontent.com/file/id-11134207-81ztm-murajmjt7pxfe0",
   peralatan:
     "https://down-id.img.susercontent.com/file/id-11134207-81ztl-mqbv2mbam6f460",
   popok:
@@ -294,8 +296,8 @@ export const guides: BlogPost[] = [
       en: "Parents searching for an MPASI shop in Bali usually need complementary-food nutrition and safe feeding tools. HiMoon Baby & Kids in Badung Regency sells Bunda Elia BB Booster Rice MPASI at Rp55,000 catalog and a stainless MPASI strainer around Rp29,500, following Shopee himoonbabykids. Complementary feeding usually starts around 6 months when a baby can sit and shows interest; begin with smooth textures, tiny portions, and one new food every few days. We are not a nutrition clinic; follow IDAI or your clinician. Shop in-store, on WhatsApp, or Shopee for delivery across Denpasar and Indonesia. Compare with specialist bulk-ingredient MPASI stores if you need that range; HiMoon’s edge is MPASI plus diapers and skincare in one Shopee shop.",
     },
     content: {
-      id: "Kompetitor lokal seperti MPASI Store Bali fokus bahan dan alat masak. HiMoon menempati celah: nutrisi Bunda Elia, peralatan, plus kebutuhan bayi lain yang sama-sama bisa di-checkout Shopee.",
-      en: "Local competitors such as MPASI Store Bali focus on ingredients and cookware. HiMoon occupies the mix of Bunda Elia nutrition, tools, and other baby needs on one Shopee checkout.",
+      id: "Kompetitor lokal seperti MPASI Store Bali fokus bahan dan alat masak. HiMoon menempati celah: nutrisi Bunda Elia, peralatan, plus kebutuhan bayi lain yang sama-sama bisa di-checkout Shopee. Harga SKU santan: [harga Bunda Elia santan original](/blog/harga-bunda-elia-santan-original).",
+      en: "Local competitors such as MPASI Store Bali focus on ingredients and cookware. HiMoon occupies the mix of Bunda Elia nutrition, tools, and other baby needs on one Shopee checkout. Coconut-milk SKU price: [authentic Bunda Elia santan price](/blog/harga-bunda-elia-santan-original).",
     },
     sections: [
       {
@@ -314,8 +316,8 @@ export const guides: BlogPost[] = [
           en: "Pricing",
         },
         body: {
-          id: "Katalog: MPASI Bunda Elia BB Booster Rice Rp55.000; saringan MPASI stainless Rp29.500. Mom Uung / ASI booster sesuai stok Shopee, harga live di listing.",
-          en: "Catalog: Bunda Elia BB Booster Rice Rp55,000; stainless MPASI strainer Rp29,500. Mom Uung / ASI booster follows Shopee stock and live listing price.",
+          id: "Katalog: MPASI Bunda Elia BB Booster Rice Rp55.000; saringan MPASI stainless Rp29.500 di [peralatan bayi](/shop/peralatan-bayi). Kaldu, fat oil, santan, dan kecap saus Bunda Elia: konfirmasi di Shopee himoonbabykids (baris katalog tidak memuat angka). Harga SKU santan: [harga Bunda Elia santan original](/blog/harga-bunda-elia-santan-original). Mom Uung / ASI booster sesuai stok Shopee, harga live di listing.",
+          en: "Catalog: Bunda Elia BB Booster Rice Rp55,000; stainless MPASI strainer Rp29,500 in [baby equipment](/shop/peralatan-bayi). Bunda Elia kaldu, fat oil, coconut-milk powder, and soy sauce: confirm on Shopee himoonbabykids (catalog rows have no number). Coconut-milk SKU price: [authentic Bunda Elia santan price](/blog/harga-bunda-elia-santan-original). Mom Uung / ASI booster follows Shopee stock and live listing price.",
         },
       },
       {
@@ -399,9 +401,9 @@ export const guides: BlogPost[] = [
     },
     shopHref: "/shop/mpasi",
     relatedSlugs: [
+      "harga-bunda-elia-santan-original",
       "panduan-mpasi-6-bulan",
       "perlengkapan-bayi-baru-lahir",
-      "beli-sunscreen-bayi",
     ],
   },
   {
@@ -454,8 +456,8 @@ export const guides: BlogPost[] = [
           en: "Bunda Elia nutrition",
         },
         body: {
-          id: "Jika Anda memilih produk Bunda Elia, ikuti takaran di kemasan. HiMoon meritel produk tersebut; kami tidak meracik MPASI custom.",
-          en: "If you choose Bunda Elia, follow the pack directions. HiMoon retails that product; we do not mix custom MPASI.",
+          id: "Jika Anda memilih produk Bunda Elia, ikuti takaran di kemasan. HiMoon meritel BB Booster Rice (katalog Rp55.000), plus kaldu, fat oil, [santan MPASI](/shop/mpasi/bumbu-bunda-elia-coconut-milk-powder-santan-mpasi-santan-anak-bb-booster-mpasi-s), dan kecap sesuai listing. Harga santan: [harga Bunda Elia santan original](/blog/harga-bunda-elia-santan-original) — konfirmasi di Shopee himoonbabykids. Kami tidak meracik MPASI custom dan tidak menjanjikan naik berat badan.",
+          en: "If you choose Bunda Elia, follow the pack directions. HiMoon retails BB Booster Rice (catalog Rp55,000), plus kaldu, fat oil, [coconut-milk powder](/shop/mpasi/bumbu-bunda-elia-coconut-milk-powder-santan-mpasi-santan-anak-bb-booster-mpasi-s), and soy sauce as listed. Santan price: [authentic Bunda Elia santan price](/blog/harga-bunda-elia-santan-original) — confirm on Shopee himoonbabykids. We do not mix custom MPASI and we do not promise weight gain.",
         },
       },
     ],
@@ -528,7 +530,7 @@ export const guides: BlogPost[] = [
       en: "Baby MPASI tools at HiMoon Bali",
     },
     shopHref: "/shop/mpasi",
-    relatedSlugs: ["toko-mpasi-bali", "perlengkapan-bayi-baru-lahir"],
+    relatedSlugs: ["harga-bunda-elia-santan-original", "toko-mpasi-bali", "perlengkapan-bayi-baru-lahir"],
   },
   {
     slug: "perawatan-kulit-bayi-sensitif",
@@ -878,6 +880,170 @@ export const guides: BlogPost[] = [
     },
     shopHref: "/shop/popok",
     relatedSlugs: ["tips-memilih-popok-bayi", "perlengkapan-bayi-baru-lahir"],
+  },
+  {
+    slug: "harga-bunda-elia-santan-original",
+    phase: "month1",
+    query: {
+      id: "harga Bunda Elia santan original",
+      en: "Bunda Elia coconut milk powder original price",
+    },
+    title: {
+      id: "Harga Bunda Elia santan original — coconut milk powder MPASI 6 bulan Badung & Shopee",
+      en: "Bunda Elia santan original price — coconut milk powder MPASI 6 months in Badung & Shopee",
+    },
+    excerpt: {
+      id: "Harga Bunda Elia santan original di HiMoon Badung: konfirmasi di Shopee himoonbabykids (katalog situs tidak memuat angka). Bandingkan jujur dengan BB Booster Rice katalog Rp55.000, lalu Beli di Shopee ke listing coconut milk powder MPASI 6 bulan.",
+      en: "Authentic Bunda Elia santan price at HiMoon Badung: confirm on Shopee himoonbabykids (the site catalog has no number). Honest neighbor: BB Booster Rice catalog Rp55,000. Then Buy on Shopee on the coconut-milk powder MPASI 6-month listing.",
+    },
+    speakable: {
+      id: "Bunda Elia santan original adalah coconut milk powder / santan MPASI / BB booster santan yang kami jual di HiMoon Baby & Kids, toko ritel di Kabupaten Badung, Bali. Kami bukan klinik gizi dan bukan official store pabrik. Nama listing katalog: Bumbu Bunda Elia Coconut Milk Powder / Santan MPASI / Santan Anak / BB Booster MPASI / Santan Organik / Lemak MPASI / Lemak Bayi. Tulisan santan organik dan lemak bayi milik judul listing Shopee; kami tidak menjanjikan produk organik, lemak tertentu, atau naik berat badan. Harga: konfirmasi di Shopee himoonbabykids. Baris katalog situs tidak memuat angka, jadi kami tidak menulis IDR di halaman ini. Tombol oranye Beli di Shopee membuka listing item itu, bukan beranda toko. Isi kemasan, gram, dan cara takar hanya yang tertera di judul serta pilihan Shopee — kami tidak membuat takaran. Ini santan MPASI, bukan beras, bukan kaldu, bukan minyak fat oil, dan bukan ASI booster. Tetangga jujur di etalase: Bunda Elia BB Booster Rice katalog Rp55.000 (beras MPASI; CTA kartu masih ke beranda himoonbabykids). Kaldu, fat oil, dan kecap saus Bunda Elia ada dengan URL item; konfirmasi di Shopee himoonbabykids. Saringan MPASI stainless tercatat terpisah di kategori peralatan bayi, katalog Rp29.500. Ongkir tidak termasuk. Yang termasuk: produk original sesuai listing, bantuan pilih item via WhatsApp, ambil di toko Badung atau kirim Shopee ke Denpasar, Canggu, Kuta, dan luar Bali. Halaman ini untuk ibu hamil dan new mom yang mencari harga Bunda Elia santan original untuk MPASI sekitar 6 bulan. Cara beli: klik Beli di Shopee ke listing coconut milk powder Bunda Elia. WhatsApp +628511214358 hanya tanya stok toko Badung, bukan keranjang bayar. Ikuti takaran di kemasan dan saran tenaga kesehatan; reaksi yang mengkhawatirkan ke dokter anak.",
+      en: "Authentic Bunda Elia santan is the coconut milk powder / MPASI santan / BB booster coconut-milk SKU that we sell at HiMoon Baby & Kids, a retailer in Badung Regency, Bali. We are not a nutrition clinic and not a factory official store. Catalog listing name: Bumbu Bunda Elia Coconut Milk Powder / Santan MPASI / Santan Anak / BB Booster MPASI / Santan Organik / Lemak MPASI / Lemak Bayi. Organic and baby-fat wording belongs to the Shopee listing title; we do not promise organic status, a fat profile, or weight gain. Price: confirm on Shopee himoonbabykids. The site catalog row has no number, so we do not print IDR on this page. The orange Buy on Shopee button opens that item listing, not the shop home. Pack size, grams, and serving are only what the title and Shopee options show — we do not invent a serving chart. This is MPASI coconut-milk powder, not rice, not broth, not fat oil, and not an ASI booster. Honest neighbor: Bunda Elia BB Booster Rice catalog Rp55,000 (MPASI rice; that card still opens the himoonbabykids shop home). Kaldu, fat oil, and soy sauce from the same brand have item URLs; confirm those prices on Shopee himoonbabykids too. The stainless MPASI strainer is listed separately in baby equipment at catalog Rp29,500. Shipping is not included. Included: authentic listed goods, WhatsApp help choosing an item, Badung pickup or Shopee ship to Denpasar, Canggu, Kuta, and outside Bali. This page is for pregnant and new moms looking up the original Bunda Elia santan price for complementary feeding around 6 months. How to buy: click Buy on Shopee on the Bunda Elia coconut-milk powder listing. WhatsApp +628511214358 is only for Badung in-store stock, not a payment cart. Follow the pack directions and your clinician; a worrying reaction needs a pediatrician.",
+    },
+    content: {
+      id: "Kami meritel santan MPASI yang memang ada di etalase: [Bunda Elia coconut milk powder](/shop/mpasi/bumbu-bunda-elia-coconut-milk-powder-santan-mpasi-santan-anak-bb-booster-mpasi-s). Halaman ini menjawab harga (konfirmasi di Shopee himoonbabykids), apa yang termasuk, apakah original itu worth it dibanding [BB Booster Rice](/shop/mpasi/bumbu-bunda-elia-bb-booster-rice-mpasi-beras) katalog Rp55.000 atau tetangga kaldu / fat oil, dan cara Beli di Shopee ke listing item — tanpa mengarang angka, klaim organik, atau janji naik berat badan. Lanjut ke [katalog MPASI](/shop/mpasi), [toko MPASI Bali](/blog/toko-mpasi-bali), [panduan MPASI 6 bulan](/blog/panduan-mpasi-6-bulan), atau etalase campur di [/shop](/shop).",
+      en: "We retail the MPASI coconut-milk powder that is actually in the shop: [Bunda Elia coconut milk powder](/shop/mpasi/bumbu-bunda-elia-coconut-milk-powder-santan-mpasi-santan-anak-bb-booster-mpasi-s). This page answers price (confirm on Shopee himoonbabykids), what is included, whether original is worth it versus [BB Booster Rice](/shop/mpasi/bumbu-bunda-elia-bb-booster-rice-mpasi-beras) catalog Rp55,000 or neighbor kaldu / fat oil, and how to Buy on Shopee on the item listing — without inventing a number, an organic claim, or a weight-gain promise. Continue to the [MPASI catalog](/shop/mpasi), [Bali MPASI shop](/blog/toko-mpasi-bali), [6-month MPASI guide](/blog/panduan-mpasi-6-bulan), or the mixed catalog at [/shop](/shop).",
+    },
+    sections: [
+      {
+        heading: {
+          id: "Apa itu, harga katalog, dan isi kemasan",
+          en: "What it is, catalog price, and pack",
+        },
+        body: {
+          id: "Bunda Elia santan adalah coconut milk powder / santan MPASI di [katalog MPASI](/shop/mpasi), bukan beras MPASI, bukan kaldu, bukan minyak fat oil, dan bukan ASI booster. Nama lengkap listing: Bumbu Bunda Elia Coconut Milk Powder / Santan MPASI / Santan Anak / BB Booster MPASI / Santan Organik / Lemak MPASI / Lemak Bayi. Harga: konfirmasi di Shopee himoonbabykids. Baris katalog situs tidak memuat angka, jadi kami tidak menulis IDR di sini. Ongkir tidak termasuk dan dihitung di checkout Shopee. Isi, gram, dan varian hanya yang muncul di judul plus pilihan listing; takaran usia ada di kemasan Bunda Elia — kami tidak menebak sendok untuk bayi Anda. Promo, stok, dan harga final selalu konfirmasi di Shopee himoonbabykids sebelum bayar. Jika halaman ini dan etalase berbeda, Shopee yang menang. Kami toko ritel himoonbabykids di Kabupaten Badung, bukan klaim official store pabrik kecuali Shopee sendiri menampilkannya demikian.",
+          en: "Bunda Elia santan is the coconut milk powder / MPASI santan in the [MPASI catalog](/shop/mpasi), not MPASI rice, not broth, not fat oil, and not an ASI booster. Full listing name: Bumbu Bunda Elia Coconut Milk Powder / Santan MPASI / Santan Anak / BB Booster MPASI / Santan Organik / Lemak MPASI / Lemak Bayi. Price: confirm on Shopee himoonbabykids. The site catalog row has no number, so we do not print IDR here. Shipping is not included and is calculated at Shopee checkout. Pack contents are only what the title plus listing options show; serving age is on the Bunda Elia pack — we do not guess spoons for your baby. Promos, stock, and the final price: confirm on Shopee himoonbabykids before paying. If this page and the shop disagree, Shopee wins. We are the himoonbabykids retailer in Badung Regency, not a factory official store unless Shopee itself labels it that way.",
+        },
+      },
+      {
+        heading: {
+          id: "Original / vs BB Booster Rice / vs kaldu & fat oil / worth it?",
+          en: "Original / vs BB Booster Rice / vs kaldu & fat oil / worth it?",
+        },
+        body: {
+          id: "Original di sini artinya kami meritel listing santan Bunda Elia yang ada di etalase himoonbabykids, bukan bubuk tanpa merek yang di-relabel. Worth it atau tidak tergantung apakah Anda butuh santan MPASI 6 bulan dari toko yang bisa dikonfirmasi — plus opsi lihat fisik di Badung — bukan stiker termurah dan bukan janji organik atau naik berat badan. Kata organik dan lemak di judul adalah kata listing Shopee, bukan klaim tambahan HiMoon. Tetangga jujur: [Bunda Elia BB Booster Rice](/shop/mpasi/bumbu-bunda-elia-bb-booster-rice-mpasi-beras) katalog Rp55.000 (judul listing: beras MPASI Beef Steak / Salmon / Chicken). Itu karbohidrat dasar; santan di halaman ini adalah coconut milk powder. [Kaldu Bunda Elia](/shop/mpasi/bumbu-bunda-elia-bpom-kaldu-mpasi-kaldu-anak-kaldu-bayi-non-gula-garam-kaldu-non), [fat oil](/shop/mpasi/bumbu-bunda-elia-chicken-fat-oil-beef-fat-oil-minyak-mpasi-bb-booster-mpasi-lema), dan [kecap saus](/shop/mpasi/bumbu-bunda-elia-kecap-saus-non-msg-kecap-saus-mpasi-kecap-saus-anak-kecap-saus-) ada di etalase yang sama dengan URL item — namakan di keranjang, jangan tebak IDR; konfirmasi di Shopee himoonbabykids. Bandingkan dengan toko MPASI spesialis bahan curah di Bali: mereka unggul di kiloan, kami unggul di SKU brand plus popok dan skincare di satu Shopee shop. Metode banding ada di [/metodologi-perbandingan](/metodologi-perbandingan): SKU nyata, iklim Bali, tanpa panel palsu. Reaksi yang mengkhawatirkan tetap ke tenaga kesehatan — HiMoon tidak mendiagnosis.",
+          en: "Original here means we retail the Bunda Elia santan listing that is in the himoonbabykids shop, not an unbranded powder relabeled. Whether it is worth it depends on whether you want 6-month MPASI coconut-milk powder from a shop you can verify — plus the option to see it in Badung — not the cheapest sticker and not an organic or weight-gain promise. Organic and fat wording in the title is Shopee listing copy, not an extra HiMoon claim. Honest neighbor: [Bunda Elia BB Booster Rice](/shop/mpasi/bumbu-bunda-elia-bb-booster-rice-mpasi-beras) catalog Rp55,000 (listing title: MPASI rice Beef Steak / Salmon / Chicken). That is a carb base; santan on this page is coconut-milk powder. [Bunda Elia kaldu](/shop/mpasi/bumbu-bunda-elia-bpom-kaldu-mpasi-kaldu-anak-kaldu-bayi-non-gula-garam-kaldu-non), [fat oil](/shop/mpasi/bumbu-bunda-elia-chicken-fat-oil-beef-fat-oil-minyak-mpasi-bb-booster-mpasi-lema), and [soy sauce](/shop/mpasi/bumbu-bunda-elia-kecap-saus-non-msg-kecap-saus-mpasi-kecap-saus-anak-kecap-saus-) sit in the same aisle with item URLs — name them in the cart, do not guess IDR; confirm on Shopee himoonbabykids. Compare with Bali bulk-ingredient MPASI stores: they win on kilos, we win on a branded SKU plus diapers and skincare in one Shopee shop. Comparison method is on [/metodologi-perbandingan](/metodologi-perbandingan): real SKUs, Bali climate, no fake panel. A worrying reaction still needs a clinician — HiMoon does not diagnose.",
+        },
+      },
+      {
+        heading: {
+          id: "MPASI 6 bulan — tanpa diagnosis gizi",
+          en: "6-month MPASI — no nutrition diagnosis",
+        },
+        body: {
+          id: "MPASI umumnya dimulai sekitar usia 6 bulan saat bayi bisa duduk dengan bantuan dan menunjukkan minat makan. Itu informasi umum, bukan diagnosis kesiapan anak Anda. Ikuti tanda kesiapan, takaran di kemasan Bunda Elia, dan tenaga kesehatan. Langkah praktis ada di [panduan MPASI 6 bulan](/blog/panduan-mpasi-6-bulan). Peta toko: [toko MPASI Bali](/blog/toko-mpasi-bali). Peralatan yang sering dibeli bersamaan: [saringan MPASI stainless](/shop/peralatan-bayi/saringan-mpasi-ceko-stainless-steel-bpa-free) di [peralatan bayi](/shop/peralatan-bayi), katalog Rp29.500. Anda tidak wajib beli blender di hari pertama. Santan bukan pengganti ASI; MPASI mendampingi, bukan otomatis mengganti. Judul listing Shopee menyebut santan organik dan lemak bayi — itu kata listing merek, bukan janji HiMoon. Jika muncul reaksi yang mengkhawatirkan, hentikan makanan pemicu dan hubungi tenaga kesehatan — HiMoon tidak mendiagnosis alergi dan tidak menjanjikan naik berat badan.",
+          en: "Complementary feeding usually starts around 6 months when a baby can sit with support and shows interest in food. That is general information, not a readiness diagnosis for your child. Follow readiness signs, Bunda Elia pack directions, and your clinician. Practical steps are in the [6-month MPASI guide](/blog/panduan-mpasi-6-bulan). Store map: [Bali MPASI shop](/blog/toko-mpasi-bali). A tool often bought alongside: the [stainless MPASI strainer](/shop/peralatan-bayi/saringan-mpasi-ceko-stainless-steel-bpa-free) on [baby equipment](/shop/peralatan-bayi), catalog Rp29,500. You do not need a blender on day one. Coconut-milk powder is not a breast-milk substitute; MPASI complements, it does not automatically replace. The Shopee listing title mentions organic santan and baby fat — that is brand listing wording, not a HiMoon promise. If a worrying reaction appears, stop the suspected food and contact a clinician — HiMoon does not diagnose allergies and does not promise weight gain.",
+        },
+      },
+      {
+        heading: {
+          id: "Cara Beli di Shopee — WhatsApp hanya tanya stok",
+          en: "How to Buy on Shopee — WhatsApp is stock only",
+        },
+        body: {
+          id: "Checkout utama: tombol oranye Beli di Shopee ke listing item coconut milk powder Bunda Elia di toko himoonbabykids agar harga, stok, dan ongkir Badung–Denpasar live. Buka juga kartu PDP [Bunda Elia santan](/shop/mpasi/bumbu-bunda-elia-coconut-milk-powder-santan-mpasi-santan-anak-bb-booster-mpasi-s) atau [katalog MPASI](/shop/mpasi) untuk tetangga BB Booster Rice, kaldu, fat oil, dan kecap, atau [/shop](/shop) jika ingin etalase campur MPASI, popok, dan skincare. WhatsApp +628511214358 untuk tanya stok toko fisik Badung sebelum perjalanan jauh — bukan keranjang bayar. Ambil di toko hanya setelah stok dikonfirmasi. Kirim ke luar Bali mengikuti kurir Shopee di checkout. Panduan terkait: [toko MPASI Bali](/blog/toko-mpasi-bali) (peta cluster) dan [panduan MPASI 6 bulan](/blog/panduan-mpasi-6-bulan) (urutan mulai makan).",
+          en: "Primary checkout: the orange Buy on Shopee button to the Bunda Elia coconut-milk powder item listing in the himoonbabykids shop so price, stock, and Badung–Denpasar shipping are live. Also open the [Bunda Elia santan](/shop/mpasi/bumbu-bunda-elia-coconut-milk-powder-santan-mpasi-santan-anak-bb-booster-mpasi-s) PDP or the [MPASI catalog](/shop/mpasi) for neighbors BB Booster Rice, kaldu, fat oil, and soy sauce, or [/shop](/shop) for the mixed MPASI, diaper, and skincare catalog. WhatsApp +628511214358 to ask Badung in-store stock before a long trip — not a payment cart. Pickup only after stock is confirmed. Ship outside Bali with the Shopee courier at checkout. Related guides: [Bali MPASI shop](/blog/toko-mpasi-bali) (cluster map) and [6-month MPASI guide](/blog/panduan-mpasi-6-bulan) (start-solids sequence).",
+        },
+      },
+    ],
+    inclusions: {
+      id: [
+        "Bunda Elia santan original (coconut milk powder / santan MPASI sesuai listing) — Beli di Shopee ke URL item; konfirmasi di Shopee himoonbabykids",
+        "Tetangga etalase: BB Booster Rice (katalog Rp55.000; CTA kartu masih beranda toko)",
+        "Kaldu, fat oil, kecap saus Bunda Elia — namakan, konfirmasi di Shopee himoonbabykids (tanpa angka tebakan)",
+        "Saringan MPASI stainless di peralatan bayi (katalog Rp29.500)",
+        "Barang sesuai listing Shopee himoonbabykids; isi mengikuti judul, bukan takaran atau klaim organik yang kami buat",
+        "Checkout Beli di Shopee; WhatsApp tanya stok toko Badung",
+        "Kirim Shopee ke Denpasar–Canggu–luar Bali, atau ambil Badung setelah stok dikonfirmasi",
+      ],
+      en: [
+        "Authentic Bunda Elia santan (coconut milk powder / MPASI santan as listed) — Buy on Shopee on the item URL; confirm price on Shopee himoonbabykids",
+        "Shop neighbor: BB Booster Rice (catalog Rp55,000; card CTA still shop home)",
+        "Kaldu, fat oil, soy sauce — name them, confirm on Shopee himoonbabykids (no guessed numbers)",
+        "Stainless MPASI strainer in baby equipment (catalog Rp29,500)",
+        "Goods as listed on Shopee himoonbabykids; pack follows the title, not a chart or organic claim we invent",
+        "Buy on Shopee checkout; WhatsApp for Badung in-store stock",
+        "Shopee ship to Denpasar–Canggu–beyond Bali, or Badung pickup after stock is confirmed",
+      ],
+    },
+    priceNote: {
+      id: "Bunda Elia santan: konfirmasi di Shopee himoonbabykids (baris katalog situs tidak memuat angka; tombol oranye ke listing item). BB Booster Rice katalog Rp55.000 di kategori MPASI (CTA kartu masih beranda toko). Kaldu, fat oil, dan kecap Bunda Elia: konfirmasi di Shopee himoonbabykids. Saringan MPASI Rp29.500 di peralatan bayi. Ongkir tidak termasuk. Konfirmasi di Shopee himoonbabykids sebelum checkout.",
+      en: "Bunda Elia santan: confirm on Shopee himoonbabykids (the site catalog row has no number; the orange button goes to the item listing). BB Booster Rice catalog Rp55,000 in the MPASI category (card CTA still shop home). Kaldu, fat oil, and soy sauce: confirm on Shopee himoonbabykids. MPASI strainer Rp29,500 in equipment. Shipping not included. Confirm on Shopee himoonbabykids before checkout.",
+    },
+    faqs: [
+      {
+        question: {
+          id: "Berapa harga Bunda Elia santan original di HiMoon?",
+          en: "How much is authentic Bunda Elia santan at HiMoon?",
+        },
+        answer: {
+          id: "Kami tidak menulis angka di halaman ini. Baris katalog situs untuk santan / coconut milk powder Bunda Elia tidak memuat IDR, jadi konfirmasi di Shopee himoonbabykids sebelum bayar. Ongkir dihitung di checkout. Tetangga etalase BB Booster Rice katalog Rp55.000.",
+          en: "We do not print a number on this page. The site catalog row for Bunda Elia coconut-milk powder has no IDR, so confirm on Shopee himoonbabykids before paying. Shipping is calculated at checkout. Shop neighbor BB Booster Rice is catalog Rp55,000.",
+        },
+      },
+      {
+        question: {
+          id: "Santan vs BB Booster Rice vs kaldu — mana yang worth it?",
+          en: "Santan vs BB Booster Rice vs kaldu — which is worth it?",
+        },
+        answer: {
+          id: "Tidak ada pemenang medis dan tidak ada janji organik atau naik berat badan. Santan Bunda Elia (harga konfirmasi di Shopee) adalah coconut milk powder MPASI. BB Booster Rice katalog Rp55.000 adalah beras MPASI. Kaldu dan fat oil ada di etalase yang sama; konfirmasi di Shopee himoonbabykids. Ikuti kemasan, reaksi parah ke tenaga kesehatan. Metode lengkap di /metodologi-perbandingan.",
+          en: "There is no medical winner and no promised organic status or weight gain. Bunda Elia santan (confirm price on Shopee) is MPASI coconut-milk powder. BB Booster Rice catalog Rp55,000 is MPASI rice. Kaldu and fat oil are in the same shop; confirm on Shopee himoonbabykids. Follow the pack; a severe reaction needs a clinician. Full method is on /metodologi-perbandingan.",
+        },
+      },
+      {
+        question: {
+          id: "Apakah HiMoon official store Bunda Elia?",
+          en: "Is HiMoon the Bunda Elia official store?",
+        },
+        answer: {
+          id: "Kami toko ritel himoonbabykids di Kabupaten Badung, bukan klaim official store pabrik kecuali Shopee menampilkannya demikian. Beli di Shopee ke listing santan Bunda Elia, atau tanya stok toko via WhatsApp.",
+          en: "We are the himoonbabykids retail shop in Badung Regency, not a factory official store unless Shopee itself labels it that way. Buy on Shopee on the Bunda Elia santan listing, or WhatsApp for in-store stock.",
+        },
+      },
+      {
+        question: {
+          id: "Bagaimana cara Beli di Shopee dari artikel ini?",
+          en: "How do I Buy on Shopee from this article?",
+        },
+        answer: {
+          id: "Klik tombol oranye Beli di Shopee — itu ke listing item coconut milk powder Bunda Elia di toko himoonbabykids. Atau buka /shop/mpasi lalu kartu santan. WhatsApp hanya untuk tanya stok toko Badung, bukan pembayaran.",
+          en: "Click the orange Buy on Shopee button — it opens the Bunda Elia coconut-milk powder item listing in the himoonbabykids shop. Or open /shop/mpasi then the santan card. WhatsApp is for Badung stock questions, not payment.",
+        },
+      },
+    ],
+    publishedAt: "2026-11-30",
+    updatedAt: SITE_CONTENT_UPDATED,
+    readTime: 8,
+    image: SHOPEE_IMG.santan,
+    imageAlt: {
+      id: "Bunda Elia santan original coconut milk powder MPASI di HiMoon Badung dan Shopee",
+      en: "Authentic Bunda Elia santan coconut milk powder MPASI at HiMoon Badung and Shopee",
+    },
+    shopHref: "/shop/mpasi",
+    relatedSlugs: ["toko-mpasi-bali", "panduan-mpasi-6-bulan"],
+    emitFaqPageSchema: false,
+    shopeeHref:
+      "https://shopee.co.id/Bumbu-Bunda-Elia-Coconut-Milk-Powder-Santan-MPASI-Santan-Anak-BB-Booster-MPASI-Santan-Organik-Lemak-MPASI-Lemak-Bayi-i.1869688077.46319042106",
+    featuredProductSlugs: [
+      "bumbu-bunda-elia-coconut-milk-powder-santan-mpasi-santan-anak-bb-booster-mpasi-s",
+      "bumbu-bunda-elia-bb-booster-rice-mpasi-beras",
+      "bumbu-bunda-elia-bpom-kaldu-mpasi-kaldu-anak-kaldu-bayi-non-gula-garam-kaldu-non",
+    ],
+    cta: {
+      title: {
+        id: "Beli Bunda Elia santan original di Shopee",
+        en: "Buy authentic Bunda Elia santan on Shopee",
+      },
+      body: {
+        id: "Satu SKU coconut milk powder / santan MPASI Bunda Elia. Harga tidak kami tebak di halaman ini — konfirmasi di Shopee himoonbabykids. Tombol oranye ke listing item, bukan beranda toko. BB Booster Rice Rp55.000 adalah tetangga etalase, bukan pemenang medis. WhatsApp hanya untuk tanya stok toko Badung.",
+        en: "One Bunda Elia coconut-milk powder / MPASI santan SKU. We do not guess a price on this page — confirm on Shopee himoonbabykids. The orange button goes to the item listing, not the shop home. BB Booster Rice Rp55,000 is a shop neighbor, not a medical winner. WhatsApp is only for Badung in-store stock.",
+      },
+      button: {
+        id: "Lihat katalog MPASI",
+        en: "Browse MPASI catalog",
+      },
+    },
   },
   {
     slug: "asi-booster-ibu-menyusui",

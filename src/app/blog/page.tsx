@@ -12,7 +12,7 @@ import { siteConfig } from "@/lib/site-config";
 export const metadata: Metadata = buildIndonesiaPageMetadata({
   title: "Panduan Beli MPASI, Sunscreen & Popok | HiMoon",
   description:
-    "Artikel niat beli dari HiMoon Baby & Kids: perlengkapan bayi baru lahir, sunscreen Moell, toko MPASI, popok. Setiap panduan ke katalog dan Shopee himoonbabykids.",
+    "Artikel niat beli dari HiMoon Baby & Kids: perlengkapan bayi baru lahir, sunscreen Moell, toko MPASI, harga Bunda Elia santan original, popok. Setiap panduan ke katalog dan Shopee himoonbabykids.",
   path: "/blog",
   keywords: [
     "Baby Shop",

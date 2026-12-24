@@ -36,6 +36,12 @@ export const keywordStrategy = {
       path: "/blog/toko-mpasi-bali",
     },
     {
+      query: "harga Bunda Elia santan original",
+      intent: "commercial",
+      why: "Next Bunda Elia SKU with a live Shopee item URL after rice/kaldu/fat oil drafts; coconut milk powder converts 6-month MPASI searches.",
+      path: "/blog/harga-bunda-elia-santan-original",
+    },
+    {
       query: "Makuku vs MamyPoko",
       intent: "comparison",
       why: "High-intent diaper research; both brands are in the HiMoon catalog.",

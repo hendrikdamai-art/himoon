@@ -219,6 +219,43 @@ export function itemListSchema(
   };
 }
 
+export function aggregateOfferSchema({
+  path,
+  name = "Katalog perlengkapan bayi HiMoon",
+  description,
+  lowPrice,
+  highPrice,
+  offerCount,
+}: {
+  path: string;
+  name?: string;
+  description?: string;
+  lowPrice: number;
+  highPrice: number;
+  offerCount: number;
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    name,
+    description,
+    url: absoluteUrl(path),
+    brand: {
+      "@type": "Brand",
+      name: siteConfig.name,
+    },
+    offers: {
+      "@type": "AggregateOffer",
+      priceCurrency: "IDR",
+      lowPrice: String(lowPrice),
+      highPrice: String(highPrice),
+      offerCount: String(offerCount),
+      availability: "https://schema.org/InStock",
+      url: siteConfig.shopeeShopUrl,
+    },
+  };
+}
+
 export function productSchema(product: Product) {
   const pageUrl = absoluteUrl(productPath(product));
   const categoryLabel =

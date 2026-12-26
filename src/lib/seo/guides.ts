@@ -36,8 +36,8 @@ export const guides: BlogPost[] = [
       en: "The newborn items pregnant and new moms in Bali buy first are diapers, gentle skincare, wipes, and nursing supplies. At HiMoon Baby & Kids, the himoonbabykids Shopee catalog currently starts around Rp22,500 for daily tissue up to about Rp123,000 for diapers. You do not need an MPASI blender before complementary feeding; month one is diapers, lotion, and skin protection. Baby sunscreen such as Moell matters in Bali’s strong sun and should be used as the brand label directs. HiMoon has a Badung store and Shopee checkout. WhatsApp us to confirm diaper size or in-store stock. We sell authentic branded goods. For Denpasar, Canggu, Kuta, or shipping across Indonesia, use Shopee so live stock and shipping match the himoonbabykids shop.",
     },
     content: {
-      id: "Checklist ini untuk ibu hamil trimester akhir dan new mom yang ingin belanja terkurasi, bukan supermall. Setiap item di bawah bisa dilanjutkan ke katalog HiMoon atau Shopee.",
-      en: "This checklist is for late-pregnancy and new moms who want a curated shop, not a department store. Each item below links onward to the HiMoon catalog or Shopee.",
+      id: "Checklist ini untuk ibu hamil trimester akhir dan new mom yang ingin belanja terkurasi, bukan supermall. Setiap item di bawah bisa dilanjutkan ke katalog HiMoon atau Shopee. Treatment bibir: [Beeme Honey Lollipop Balm Rp70.000](/shop/perawatan-bibir).",
+      en: "This checklist is for late-pregnancy and new moms who want a curated shop, not a department store. Each item below links onward to the HiMoon catalog or Shopee. Lip care: [Beeme Honey Lollipop Balm Rp70,000](/shop/perawatan-bibir).",
     },
     sections: [
       {
@@ -46,8 +46,8 @@ export const guides: BlogPost[] = [
           en: "Priority at 0–3 months",
         },
         body: {
-          id: "Fokus pada popok (Makuku atau MamyPoko), perawatan kulit sensitif (Gently, Mustela, Cussons), tissue lembut Paseo, dan treatment bibir jika kulit kering. Tunda pembelian MPASI sampai mendekati usia 6 bulan, kecuali Anda ingin menyiapkan blender lebih awal.",
-          en: "Focus on diapers (Makuku or MamyPoko), sensitive-skin care (Gently, Mustela, Cussons), soft Paseo tissue, and lip care if skin is dry. Delay MPASI until closer to 6 months unless you want feeding tools early.",
+          id: "Fokus pada popok (Makuku atau MamyPoko), perawatan kulit sensitif (Gently, Mustela, Cussons), tissue lembut Paseo, dan [Beeme Honey Lollipop Balm Rp70.000](/shop/perawatan-bibir) jika bibir kering. Tunda pembelian MPASI sampai mendekati usia 6 bulan, kecuali Anda ingin menyiapkan blender lebih awal.",
+          en: "Focus on diapers (Makuku or MamyPoko), sensitive-skin care (Gently, Mustela, Cussons), soft Paseo tissue, and [Beeme Honey Lollipop Balm Rp70,000](/shop/perawatan-bibir) if lips are dry. Delay MPASI until closer to 6 months unless you want feeding tools early.",
         },
       },
       {
@@ -160,12 +160,12 @@ export const guides: BlogPost[] = [
       en: "Moell baby sunscreen is available at HiMoon Badung and Shopee himoonbabykids. See catalog price, Bali-climate use, and how to checkout.",
     },
     speakable: {
-      id: "Sunscreen bayi di Bali penting karena sinar UV tinggi sepanjang tahun, terutama untuk aktivitas outdoor di Badung, Canggu, dan Denpasar. HiMoon Baby & Kids menjual Moell Sunscreen Bayi & Anak 30 gram dengan harga katalog Rp79.000, mengikuti etalase Shopee himoonbabykids. Produk ini diposisikan merek untuk kulit sensitif dan extra water resistant; selalu baca label resmi Moell untuk usia pemakaian dan cara oles. Beli sunscreen bayi original lewat toko fisik HiMoon di Kabupaten Badung, WhatsApp, atau tombol Beli di Shopee agar stok live. Kami tidak menambahkan ulasan palsu; rating toko Shopee yang disebut di situs adalah rating Shopee himoonbabykids, bukan bintang buatan di halaman ini. Patch test di area kecil jika kulit bayi sangat sensitif. Untuk kebutuhan terkait, HiMoon juga punya lotion Gently dan perawatan bibir. Kirim ke luar Bali tetap lewat Shopee.",
+      id: "Sunscreen bayi di Bali penting karena sinar UV tinggi sepanjang tahun, terutama untuk aktivitas outdoor di Badung, Canggu, dan Denpasar. HiMoon Baby & Kids menjual Moell Sunscreen Bayi & Anak 30 gram dengan harga katalog Rp79.000, mengikuti etalase Shopee himoonbabykids. Produk ini diposisikan merek untuk kulit sensitif dan extra water resistant; selalu baca label resmi Moell untuk usia pemakaian dan cara oles. Beli sunscreen bayi original lewat toko fisik HiMoon di Kabupaten Badung, WhatsApp, atau tombol Beli di Shopee agar stok live. Kami tidak menambahkan ulasan palsu; rating toko Shopee yang disebut di situs adalah rating Shopee himoonbabykids, bukan bintang buatan di halaman ini. Patch test di area kecil jika kulit bayi sangat sensitif. Untuk kebutuhan terkait, HiMoon juga punya lotion Gently dan pelembap bibir Beeme Honey Lollipop Balm Rp70.000 di kategori Perawatan Bibir. Kirim ke luar Bali tetap lewat Shopee.",
       en: "Baby sunscreen matters in Bali because UV is high year-round, especially for outdoor time in Badung, Canggu, and Denpasar. HiMoon Baby & Kids sells Moell Baby & Kids Sunscreen 30g at a catalog price of Rp79,000, matching Shopee himoonbabykids. The brand positions it for sensitive skin and extra water resistance; always read Moell’s official label for age and application. Buy authentic baby sunscreen at the Badung store, via WhatsApp, or the Buy on Shopee button for live stock. We do not invent reviews; any Shopee rating mentioned on this site is the himoonbabykids shop rating. Patch test if your baby’s skin is very reactive. Related items include Gently lotion and lip care. Ship outside Bali through Shopee.",
     },
     content: {
-      id: "Pencarian beli sunscreen bayi di Indonesia banyak berakhir di Shopee. Halaman ini menjelaskan SKU yang memang kami jual, bukan daftar merek yang tidak ada di etalase.",
-      en: "Searches for baby sunscreen in Indonesia often end on Shopee. This page covers the SKU we actually sell, not brands missing from our shop.",
+      id: "Pencarian beli sunscreen bayi di Indonesia banyak berakhir di Shopee. Halaman ini menjelaskan SKU yang memang kami jual, bukan daftar merek yang tidak ada di etalase. Setelah pantai, [pelembap bibir Beeme Rp70.000](/shop/perawatan-bibir) ada di kategori terpisah.",
+      en: "Searches for baby sunscreen in Indonesia often end on Shopee. This page covers the SKU we actually sell, not brands missing from our shop. After the beach, [Beeme lip balm Rp70,000](/shop/perawatan-bibir) lives in a separate category.",
     },
     sections: [
       {
@@ -174,8 +174,8 @@ export const guides: BlogPost[] = [
           en: "Price and pack",
         },
         body: {
-          id: "Moell Sunscreen Bayi & Anak 30gr tercatat Rp79.000 di katalog HiMoon. Harga final, diskon, dan stok mengikuti Shopee. Isi kemasan dan klaim SPF ada di listing resmi; kami tidak mengubah klaim merek.",
-          en: "Moell Baby & Kids Sunscreen 30g is listed at Rp79,000 in the HiMoon catalog. Final price, discounts, and stock follow Shopee. SPF claims stay on the official listing; we do not rewrite brand claims.",
+          id: "Moell Sunscreen Bayi & Anak 30gr tercatat Rp79.000 di katalog HiMoon. Harga final, diskon, dan stok mengikuti Shopee. Isi kemasan dan klaim SPF ada di listing resmi; kami tidak mengubah klaim merek. Untuk bibir kering setelah pantai, buka [Beeme Honey Lollipop Balm Rp70.000](/shop/perawatan-bibir).",
+          en: "Moell Baby & Kids Sunscreen 30g is listed at Rp79,000 in the HiMoon catalog. Final price, discounts, and stock follow Shopee. SPF claims stay on the official listing; we do not rewrite brand claims. For dry lips after the beach, open [Beeme Honey Lollipop Balm Rp70,000](/shop/perawatan-bibir).",
         },
       },
       {
@@ -546,12 +546,12 @@ export const guides: BlogPost[] = [
       en: "Choose Gently lotion, Moell sunscreen, and lip care for baby skin in Bali’s climate. Catalog prices and HiMoon Shopee shopping.",
     },
     speakable: {
-      id: "Kulit bayi lebih tipis dan mudah iritasi, apalagi di Bali yang panas, lembap, dan berjemur kuat. HiMoon Baby & Kids menjual perawatan yang ada di etalase: Gently Hydra Soft Body Lotion Rp93.000, Moell sunscreen 30 gram Rp79.000, Beeme Honey Lollipop Balm Rp70.000, dan tisu Paseo Rp22.500. Hindari wewangian berat jika kulit mudah merah, dan lakukan patch test di area kecil. Ini bukan diagnosis dermatitis; jika ruam parah, ke dokter. Belanja original di toko Badung atau Shopee himoonbabykids. Brand lain yang kadang tersedia termasuk Mustela dan Cussons sesuai stok. Gabungkan skincare dengan popok yang tidak gesek berlebihan. Semua harga mengikuti Shopee dan bisa berubah saat promo. Untuk newborn, baca usia minimum di label sunscreen sebelum dipakai. Kirim ke Canggu, Denpasar, atau luar Bali lewat checkout Shopee agar ongkir akurat. Simpan tautan himoonbabykids untuk belanja ulang.",
-      en: "Baby skin is thinner and more reactive, especially in hot, humid, high-UV Bali. HiMoon Baby & Kids sells listed care: Gently Hydra Soft Body Lotion Rp93,000, Moell 30g sunscreen Rp79,000, Beeme lip balm Rp70,000, and Paseo tissue Rp22,500. Skip heavy fragrance if skin reddens easily, and patch test. This is not a dermatitis diagnosis; see a doctor for severe rash. Buy authentic products at the Badung store or Shopee himoonbabykids. Other brands such as Mustela and Cussons appear when in stock. Pair skincare with a diaper that does not chafe. All prices follow Shopee and can change during promotions.",
+      id: "Kulit bayi lebih tipis dan mudah iritasi, apalagi di Bali yang panas, lembap, dan berjemur kuat. HiMoon Baby & Kids menjual perawatan yang ada di etalase: Gently Hydra Soft Body Lotion Rp93.000 dan Moell sunscreen 30 gram Rp79.000 di kategori Perawatan Kulit Bayi. Pelembap bibir Beeme Honey Lollipop Balm Rp70.000 ada di kategori Perawatan Bibir, bukan di grid skincare ini. Tisu Paseo Rp22.500 ada di Peralatan Bayi. Hindari wewangian berat jika kulit mudah merah, dan lakukan patch test di area kecil. Ini bukan diagnosis dermatitis; jika ruam parah, ke dokter. Belanja original di toko Badung atau Shopee himoonbabykids. Brand lain yang kadang tersedia termasuk Mustela dan Cussons sesuai stok. Gabungkan skincare dengan popok yang tidak gesek berlebihan. Semua harga mengikuti Shopee dan bisa berubah saat promo. Untuk newborn, baca usia minimum di label sunscreen sebelum dipakai. Kirim ke Canggu, Denpasar, atau luar Bali lewat checkout Shopee agar ongkir akurat. Simpan tautan himoonbabykids untuk belanja ulang.",
+      en: "Baby skin is thinner and more reactive, especially in hot, humid, high-UV Bali. HiMoon Baby & Kids sells listed care: Gently Hydra Soft Body Lotion Rp93,000 and Moell 30g sunscreen Rp79,000 in Baby Skincare. Beeme Honey Lollipop Balm Rp70,000 is in Lip Care, not this skincare grid. Paseo tissue Rp22,500 is Baby Equipment. Skip heavy fragrance if skin reddens easily, and patch test. This is not a dermatitis diagnosis; see a doctor for severe rash. Buy authentic products at the Badung store or Shopee himoonbabykids. Other brands such as Mustela and Cussons appear when in stock. Pair skincare with a diaper that does not chafe. All prices follow Shopee and can change during promotions.",
     },
     content: {
-      id: "Halaman ini merangkum produk skincare yang memang dijual HiMoon, plus cara order ke Shopee.",
-      en: "This page summarizes skincare HiMoon actually sells, plus how to order on Shopee.",
+      id: "Halaman ini merangkum produk skincare yang memang dijual HiMoon, plus cara order ke Shopee. Pelembap bibir Beeme ada di [Perawatan Bibir Rp70.000](/shop/perawatan-bibir).",
+      en: "This page summarizes skincare HiMoon actually sells, plus how to order on Shopee. Beeme lip balm is on [Lip Care Rp70,000](/shop/perawatan-bibir).",
     },
     sections: [
       {
@@ -570,8 +570,8 @@ export const guides: BlogPost[] = [
           en: "Catalog prices",
         },
         body: {
-          id: "Paseo Rp22.500, Beeme lip balm Rp70.000, Gently Physical Sunscreen Rp75.000, Moell sunscreen Rp79.000, Gently Hydra Soft Body Lotion Rp93.000.",
-          en: "Paseo Rp22,500, Beeme lip balm Rp70,000, Gently Physical Sunscreen Rp75,000, Moell sunscreen Rp79,000, Gently Hydra Soft Body Lotion Rp93,000.",
+          id: "Skincare di halaman ini: Gently Physical Sunscreen Rp75.000, Moell sunscreen Rp79.000, Gently Hydra Soft Body Lotion Rp93.000. Pelembap bibir [Beeme Honey Lollipop Balm Rp70.000](/shop/perawatan-bibir) ada di kategori Perawatan Bibir. Tisu Paseo Rp22.500 ada di Peralatan Bayi.",
+          en: "Skincare on this page: Gently Physical Sunscreen Rp75,000, Moell sunscreen Rp79,000, Gently Hydra Soft Body Lotion Rp93,000. Lip care [Beeme Honey Lollipop Balm Rp70,000](/shop/perawatan-bibir) lives in Lip Care. Paseo tissue Rp22,500 is in Baby Equipment.",
         },
       },
       {
@@ -589,19 +589,19 @@ export const guides: BlogPost[] = [
       id: [
         "Lotion Gently",
         "Sunscreen Moell",
-        "Treatment bibir & tissue Paseo",
+        "Pelembap bibir Beeme di /shop/perawatan-bibir",
         "Order Shopee / toko Badung",
       ],
       en: [
         "Gently lotion",
         "Moell sunscreen",
-        "Lip care & Paseo tissue",
+        "Beeme lip balm on /shop/perawatan-bibir",
         "Shopee / Badung store order",
       ],
     },
     priceNote: {
-      id: "Skincare katalog Rp22.500–Rp100.000 tergantung item (tisu sampai refill Moell).",
-      en: "Skincare catalog Rp22,500–Rp100,000 depending on the item (tissue through Moell refill).",
+      id: "Skincare katalog Rp45.000–Rp100.000 (cologne Gently sampai refill Moell). Lip balm Beeme Rp70.000 ada di /shop/perawatan-bibir.",
+      en: "Skincare catalog Rp45,000–Rp100,000 (Gently cologne through Moell refill). Beeme lip balm Rp70,000 is on /shop/perawatan-bibir.",
     },
     faqs: [
       {

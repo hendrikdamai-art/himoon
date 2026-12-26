@@ -19,6 +19,7 @@ import {
   webPageSchema,
 } from "@/lib/seo/schema";
 import { buildIndonesiaPageMetadata } from "@/lib/seo/indonesia";
+import { LinkedText } from "@/components/seo/linked-text";
 
 type Props = {
   params: Promise<{ slug: string }>;
@@ -120,11 +121,15 @@ export default async function BlogPostPage({ params }: Props) {
         </div>
         <BlogProductCta post={post} placement="mid" />
         <div className="prose prose-lg mt-8 max-w-none text-himoon-muted">
-          <p className="mb-4 leading-relaxed">{post.content.id}</p>
+          <p className="mb-4 leading-relaxed">
+            <LinkedText text={post.content.id} />
+          </p>
           {post.sections.map((section) => (
             <section key={section.heading.id} className="mb-6">
               <h2 className="text-2xl font-bold text-himoon-blue">{section.heading.id}</h2>
-              <p className="mt-2 leading-relaxed">{section.body.id}</p>
+              <p className="mt-2 leading-relaxed">
+                <LinkedText text={section.body.id} />
+              </p>
             </section>
           ))}
         </div>

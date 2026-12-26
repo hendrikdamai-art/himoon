@@ -42,6 +42,12 @@ export const keywordStrategy = {
       path: "/blog/makuku-vs-mamypoko",
     },
     {
+      query: "harga saringan MPASI Ceko original",
+      intent: "commercial",
+      why: "P1 peralatan MPASI cluster SKU; catalog Rp29.500, Shopee CTA is shop-home (no item URL).",
+      path: "/blog/harga-saringan-mpasi-ceko-original",
+    },
+    {
       query: "ASI booster ibu menyusui",
       intent: "commercial",
       why: "Repeat-buy supplement + nursing kit for new moms.",

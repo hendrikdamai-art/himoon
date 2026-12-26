@@ -880,6 +880,169 @@ export const guides: BlogPost[] = [
     relatedSlugs: ["tips-memilih-popok-bayi", "perlengkapan-bayi-baru-lahir"],
   },
   {
+    slug: "harga-saringan-mpasi-ceko-original",
+    phase: "month1",
+    query: {
+      id: "harga saringan MPASI Ceko original",
+      en: "Ceko MPASI strainer original price",
+    },
+    title: {
+      id: "Harga saringan MPASI Ceko original — peralatan MPASI stainless Badung & Shopee",
+      en: "Ceko MPASI strainer original price — stainless feeding tool in Badung & Shopee",
+    },
+    excerpt: {
+      id: "Harga saringan MPASI Ceko original di HiMoon Badung: katalog Rp29.500. Bandingkan jujur dengan blender (tidak wajib hari pertama) dan tisu Paseo Rp22.500, lalu Beli di Shopee himoonbabykids.",
+      en: "Authentic Ceko MPASI strainer price at HiMoon Badung: catalog Rp29,500. Honest neighbor: you do not need a blender on day one; Paseo tissue is Rp22,500. Then Buy on Shopee himoonbabykids.",
+    },
+    speakable: {
+      id: "Saringan MPASI Ceko original adalah skimmer stainless steel yang kami jual di HiMoon Baby & Kids, toko ritel di Kabupaten Badung, Bali. Nama listing: Saringan MPASI Ceko Stainless Steel BPA Free – Skimmer Bayi 6–12 cm. Tulisan BPA free dan 6–12 cm milik judul Shopee, bukan klaim medis atau ukur ulang dari kami. Harga katalog Rp29.500. Tombol oranye Beli di Shopee membuka etalase himoonbabykids — baris katalog tidak punya URL item, jadi kami tidak mengarang tautan listing. Yang termasuk: barang original sesuai listing, bantuan WhatsApp tanya stok, ambil Badung atau kirim Shopee ke Denpasar. Tidak termasuk blender, sendok, atau janji tekstur medis. Ini peralatan MPASI, bukan nutrisi Bunda Elia dan bukan ASI booster. Tetangga jujur: tisu Paseo katalog Rp22.500; Bunda Elia BB Booster Rice Rp55.000; celemek Coconi konfirmasi di Shopee himoonbabykids. Untuk ibu hamil dan new mom yang mencari peralatan MPASI sekitar 6 bulan. Cara beli: Beli di Shopee himoonbabykids. WhatsApp +628511214358 hanya tanya stok toko, bukan bayar. Ikuti kemasan nutrisi terpisah; reaksi mengkhawatirkan ke dokter anak.",
+      en: "The authentic Ceko MPASI strainer is the stainless skimmer we sell at HiMoon Baby & Kids, a retailer in Badung Regency, Bali. Listing name: Saringan MPASI Ceko Stainless Steel BPA Free – Skimmer Bayi 6–12 cm. BPA free and 6–12 cm wording belongs to the Shopee title, not a medical claim or a re-measure from us. Catalog price Rp29,500. The orange Buy on Shopee button opens the himoonbabykids shop — the catalog row has no item URL, so we do not invent a listing link. Included: authentic goods as listed, WhatsApp stock help, Badung pickup or Shopee ship to Denpasar. Not included: a blender, a spoon, or a medical texture promise. This is MPASI equipment, not Bunda Elia nutrition and not an ASI booster. Honest neighbors: Paseo tissue catalog Rp22,500; Bunda Elia BB Booster Rice Rp55,000; Coconi bib confirm on Shopee himoonbabykids. For pregnant and new moms looking up the original Ceko MPASI strainer price for complementary feeding around 6 months. How to buy: Buy on Shopee himoonbabykids. WhatsApp +628511214358 is stock only, not payment. Follow a separate nutrition pack; a worrying reaction needs a pediatrician.",
+    },
+    content: {
+      id: "Kami meritel peralatan MPASI yang memang ada di etalase: [saringan MPASI Ceko stainless](/shop/peralatan-bayi/saringan-mpasi-ceko-stainless-steel-bpa-free). Halaman ini menjawab harga katalog Rp29.500, apa yang termasuk, apakah original itu worth it dibanding blender di hari pertama atau tetangga [tisu Paseo](/shop/peralatan-bayi/paseo-baby-tissue-soft-pack-130-sheets-pure-soft) Rp22.500, dan cara Beli di Shopee himoonbabykids — tanpa mengarang URL item, klaim BPA medis, atau janji volume ASI. Lanjut ke [katalog peralatan bayi](/shop/peralatan-bayi), [toko MPASI Bali](/blog/toko-mpasi-bali), [panduan MPASI 6 bulan](/blog/panduan-mpasi-6-bulan), atau etalase campur di [/shop](/shop).",
+      en: "We retail the MPASI tool that is actually in the shop: [Ceko stainless MPASI strainer](/shop/peralatan-bayi/saringan-mpasi-ceko-stainless-steel-bpa-free). This page answers catalog price Rp29,500, what is included, whether original is worth it versus a blender on day one or neighbor [Paseo tissue](/shop/peralatan-bayi/paseo-baby-tissue-soft-pack-130-sheets-pure-soft) Rp22,500, and how to Buy on Shopee himoonbabykids — without inventing an item URL, a medical BPA claim, or an ASI-volume promise. Continue to the [baby equipment catalog](/shop/peralatan-bayi), [Bali MPASI shop](/blog/toko-mpasi-bali), [6-month MPASI guide](/blog/panduan-mpasi-6-bulan), or the mixed catalog at [/shop](/shop).",
+    },
+    sections: [
+      {
+        heading: {
+          id: "Apa itu, harga katalog, dan isi listing",
+          en: "What it is, catalog price, and listing",
+        },
+        body: {
+          id: "Saringan MPASI Ceko original adalah skimmer stainless di [katalog peralatan bayi](/shop/peralatan-bayi), bukan nutrisi MPASI, bukan kaldu, bukan ASI booster, dan bukan blender. Nama lengkap listing: Saringan MPASI Ceko Stainless Steel BPA Free – Skimmer Bayi 6–12 cm. Harga katalog Rp29.500. Ongkir tidak termasuk dan dihitung di checkout Shopee. Diameter 6–12 cm dan tulisan BPA free milik judul listing; kami tidak mengukur ulang di toko dan tidak menerbitkan sertifikat tambahan. Isi keranjang: satu SKU saringan sesuai etalase, tanpa sendok atau mangkuk otomatis. Promo, stok, dan harga final selalu konfirmasi di Shopee himoonbabykids sebelum bayar. Jika halaman ini dan etalase berbeda, Shopee yang menang. Kami toko ritel himoonbabykids di Kabupaten Badung, bukan klaim pabrik Ceko atau official store kecuali Shopee sendiri menampilkannya demikian. Baris katalog tidak memuat URL item, jadi tombol oranye Beli di Shopee ke beranda toko himoonbabykids — cari judul saringan di etalase, jangan tebak tautan.",
+          en: "The authentic Ceko MPASI strainer is the stainless skimmer in the [baby equipment catalog](/shop/peralatan-bayi), not MPASI nutrition, not broth, not an ASI booster, and not a blender. Full listing name: Saringan MPASI Ceko Stainless Steel BPA Free – Skimmer Bayi 6–12 cm. Catalog price Rp29,500. Shipping is not included and is calculated at Shopee checkout. The 6–12 cm diameter and BPA-free wording belong to the listing title; we do not re-measure in store and we do not publish an extra certificate. Cart contents: one strainer SKU as listed, with no spoon or bowl bundled. Promos, stock, and the final price: confirm on Shopee himoonbabykids before paying. If this page and the shop disagree, Shopee wins. We are the himoonbabykids retailer in Badung Regency, not a Ceko factory or official store unless Shopee itself labels it that way. The catalog row has no item URL, so the orange Buy on Shopee button goes to the himoonbabykids shop home — search the strainer title in the shop, do not guess a link.",
+        },
+      },
+      {
+        heading: {
+          id: "Original / vs blender / vs tisu & celemek / worth it?",
+          en: "Original / vs blender / vs tissue & bib / worth it?",
+        },
+        body: {
+          id: "Original di sini artinya kami meritel listing saringan MPASI Ceko yang ada di etalase himoonbabykids, bukan skimmer tanpa merek yang di-relabel. Worth it atau tidak tergantung apakah Anda butuh saringan stainless untuk puree sekitar 6 bulan dari toko yang bisa dikonfirmasi — plus opsi lihat fisik di Badung — bukan janji tekstur medis dan bukan wajib beli blender di hari pertama. Banyak keluarga mulai dengan kukus dan lumat garpu; saringan membantu jika Anda ingin tekstur lebih halus, tapi itu pilihan ritel, bukan resep. Tetangga jujur di [peralatan bayi](/shop/peralatan-bayi): [tisu Paseo Soft Pack 130 sheets](/shop/peralatan-bayi/paseo-baby-tissue-soft-pack-130-sheets-pure-soft) katalog Rp22.500 (CTA kartu masih beranda toko). [Celemek silikon Coconi](/shop/peralatan-bayi/ultra-thin-silicone-bib-coconi-celemek-silikon-bayi-super-ringan) ada di etalase yang sama dengan URL item — namakan di keranjang, jangan tebak IDR; konfirmasi di Shopee himoonbabykids. Cussons baby wipes juga di kategori ini: konfirmasi di Shopee himoonbabykids. Tetangga nutrisi, bukan alat: [Bunda Elia BB Booster Rice](/shop/mpasi/bumbu-bunda-elia-bb-booster-rice-mpasi-beras) katalog Rp55.000 di [katalog MPASI](/shop/mpasi). Bandingkan dengan toko MPASI spesialis bahan curah di Bali: mereka unggul di kiloan, kami unggul di SKU peralatan plus nutrisi, popok, dan skincare di satu Shopee shop. Metode banding ada di [/metodologi-perbandingan](/metodologi-perbandingan): SKU nyata, iklim Bali, tanpa panel palsu. Reaksi yang mengkhawatirkan tetap ke tenaga kesehatan — HiMoon tidak mendiagnosis.",
+          en: "Original here means we retail the Ceko MPASI strainer listing that is in the himoonbabykids shop, not an unbranded skimmer relabeled. Whether it is worth it depends on whether you want a stainless strainer for puree around 6 months from a shop you can verify — plus the option to see it in Badung — not a medical texture promise and not a must-buy blender on day one. Many families start with steaming and mashing; a strainer helps if you want a smoother texture, but that is a retail choice, not a prescription. Honest neighbors in [baby equipment](/shop/peralatan-bayi): [Paseo Soft Pack 130 sheets](/shop/peralatan-bayi/paseo-baby-tissue-soft-pack-130-sheets-pure-soft) catalog Rp22,500 (card CTA still shop home). The [Coconi silicone bib](/shop/peralatan-bayi/ultra-thin-silicone-bib-coconi-celemek-silikon-bayi-super-ringan) sits in the same aisle with an item URL — name it in the cart, do not guess IDR; confirm on Shopee himoonbabykids. Cussons baby wipes are also in this category: confirm on Shopee himoonbabykids. Nutrition neighbor, not a tool: [Bunda Elia BB Booster Rice](/shop/mpasi/bumbu-bunda-elia-bb-booster-rice-mpasi-beras) catalog Rp55,000 in the [MPASI catalog](/shop/mpasi). Compare with Bali bulk-ingredient MPASI stores: they win on kilos, we win on an equipment SKU plus nutrition, diapers, and skincare in one Shopee shop. Comparison method is on [/metodologi-perbandingan](/metodologi-perbandingan): real SKUs, Bali climate, no fake panel. A worrying reaction still needs a clinician — HiMoon does not diagnose.",
+        },
+      },
+      {
+        heading: {
+          id: "Peralatan MPASI 6 bulan — tanpa diagnosis gizi",
+          en: "6-month MPASI tools — no nutrition diagnosis",
+        },
+        body: {
+          id: "MPASI umumnya dimulai sekitar usia 6 bulan saat bayi bisa duduk dengan bantuan dan menunjukkan minat makan. Itu informasi umum, bukan diagnosis kesiapan anak Anda. Ikuti tanda kesiapan, takaran di kemasan nutrisi terpisah, dan tenaga kesehatan. Langkah praktis ada di [panduan MPASI 6 bulan](/blog/panduan-mpasi-6-bulan). Peta toko: [toko MPASI Bali](/blog/toko-mpasi-bali). Saringan membantu membuat puree lebih halus; Anda tidak wajib beli blender, steamer, atau set lengkap di hari pertama. Saringan bukan pengganti ASI; MPASI mendampingi, bukan otomatis mengganti. Kami tidak menjanjikan volume ASI, naik berat badan, atau hasil tekstur medis. Judul listing Shopee menyebut stainless, BPA free, dan 6–12 cm — itu kata listing, bukan janji HiMoon. Jika muncul reaksi yang mengkhawatirkan pada makanan, hentikan pemicu dan hubungi tenaga kesehatan — HiMoon tidak mendiagnosis alergi.",
+          en: "Complementary feeding usually starts around 6 months when a baby can sit with support and shows interest in food. That is general information, not a readiness diagnosis for your child. Follow readiness signs, a separate nutrition pack, and your clinician. Practical steps are in the [6-month MPASI guide](/blog/panduan-mpasi-6-bulan). Store map: [Bali MPASI shop](/blog/toko-mpasi-bali). A strainer helps make smoother puree; you do not need a blender, steamer, or full set on day one. A strainer is not a breast-milk substitute; MPASI complements, it does not automatically replace. We do not promise ASI volume, weight gain, or a medical texture outcome. The Shopee listing title mentions stainless, BPA free, and 6–12 cm — that is listing wording, not a HiMoon promise. If a worrying food reaction appears, stop the suspected food and contact a clinician — HiMoon does not diagnose allergies.",
+        },
+      },
+      {
+        heading: {
+          id: "Cara Beli di Shopee — WhatsApp hanya tanya stok",
+          en: "How to Buy on Shopee — WhatsApp is stock only",
+        },
+        body: {
+          id: "Checkout utama: tombol oranye Beli di Shopee ke etalase himoonbabykids agar harga, stok, dan ongkir Badung–Denpasar live. Cari judul Saringan MPASI Ceko Stainless Steel di toko; kami tidak mengarang URL item karena katalog situs tidak memuatnya. Buka juga kartu PDP [saringan MPASI Ceko](/shop/peralatan-bayi/saringan-mpasi-ceko-stainless-steel-bpa-free) atau [katalog peralatan bayi](/shop/peralatan-bayi) untuk tetangga tisu Paseo dan celemek Coconi, [katalog MPASI](/shop/mpasi) untuk BB Booster Rice, atau [/shop](/shop) jika ingin etalase campur peralatan, nutrisi, popok, dan skincare. WhatsApp +628511214358 untuk tanya stok toko fisik Badung sebelum perjalanan jauh — bukan keranjang bayar. Ambil di toko hanya setelah stok dikonfirmasi. Kirim ke luar Bali mengikuti kurir Shopee di checkout. Panduan terkait: [toko MPASI Bali](/blog/toko-mpasi-bali) (peta cluster) dan [panduan MPASI 6 bulan](/blog/panduan-mpasi-6-bulan) (urutan mulai makan).",
+          en: "Primary checkout: the orange Buy on Shopee button to the himoonbabykids shop so price, stock, and Badung–Denpasar shipping are live. Search the title Saringan MPASI Ceko Stainless Steel in the shop; we do not invent an item URL because the site catalog does not include one. Also open the [Ceko MPASI strainer](/shop/peralatan-bayi/saringan-mpasi-ceko-stainless-steel-bpa-free) PDP or the [baby equipment catalog](/shop/peralatan-bayi) for neighbors Paseo tissue and Coconi bib, the [MPASI catalog](/shop/mpasi) for BB Booster Rice, or [/shop](/shop) for the mixed equipment, nutrition, diaper, and skincare catalog. WhatsApp +628511214358 to ask Badung in-store stock before a long trip — not a payment cart. Pickup only after stock is confirmed. Ship outside Bali with the Shopee courier at checkout. Related guides: [Bali MPASI shop](/blog/toko-mpasi-bali) (cluster map) and [6-month MPASI guide](/blog/panduan-mpasi-6-bulan) (start-solids sequence).",
+        },
+      },
+    ],
+    inclusions: {
+      id: [
+        "Saringan MPASI Ceko original (skimmer stainless sesuai listing) — katalog Rp29.500; Beli di Shopee ke beranda himoonbabykids (tidak ada URL item di katalog situs)",
+        "Tetangga etalase: tisu Paseo Soft Pack 130 sheets (katalog Rp22.500; CTA kartu masih beranda toko)",
+        "Celemek Coconi dan Cussons wipes — namakan, konfirmasi di Shopee himoonbabykids (tanpa angka tebakan)",
+        "Tetangga nutrisi: Bunda Elia BB Booster Rice di katalog MPASI (Rp55.000)",
+        "Barang sesuai listing Shopee himoonbabykids; 6–12 cm dan BPA free mengikuti judul, bukan ukur ulang atau sertifikat kami",
+        "Checkout Beli di Shopee; WhatsApp tanya stok toko Badung",
+        "Kirim Shopee ke Denpasar–Canggu–luar Bali, atau ambil Badung setelah stok dikonfirmasi",
+      ],
+      en: [
+        "Authentic Ceko MPASI strainer (stainless skimmer as listed) — catalog Rp29,500; Buy on Shopee on the himoonbabykids shop home (no item URL in the site catalog)",
+        "Shop neighbor: Paseo Soft Pack 130 sheets (catalog Rp22,500; card CTA still shop home)",
+        "Coconi bib and Cussons wipes — name them, confirm on Shopee himoonbabykids (no guessed numbers)",
+        "Nutrition neighbor: Bunda Elia BB Booster Rice in the MPASI catalog (Rp55,000)",
+        "Goods as listed on Shopee himoonbabykids; 6–12 cm and BPA free follow the title, not a re-measure or certificate we invent",
+        "Buy on Shopee checkout; WhatsApp for Badung in-store stock",
+        "Shopee ship to Denpasar–Canggu–beyond Bali, or Badung pickup after stock is confirmed",
+      ],
+    },
+    priceNote: {
+      id: "Saringan MPASI Ceko: katalog Rp29.500 (tombol oranye ke beranda Shopee himoonbabykids; katalog situs tidak memuat URL item). Tisu Paseo katalog Rp22.500 di kategori peralatan bayi. Celemek Coconi dan Cussons wipes: konfirmasi di Shopee himoonbabykids. Bunda Elia BB Booster Rice katalog Rp55.000 di kategori MPASI. Ongkir tidak termasuk. Konfirmasi di Shopee himoonbabykids sebelum checkout.",
+      en: "Ceko MPASI strainer: catalog Rp29,500 (orange button to the himoonbabykids Shopee shop home; the site catalog has no item URL). Paseo tissue catalog Rp22,500 in baby equipment. Coconi bib and Cussons wipes: confirm on Shopee himoonbabykids. Bunda Elia BB Booster Rice catalog Rp55,000 in MPASI. Shipping not included. Confirm on Shopee himoonbabykids before checkout.",
+    },
+    faqs: [
+      {
+        question: {
+          id: "Berapa harga saringan MPASI Ceko original di HiMoon?",
+          en: "How much is the authentic Ceko MPASI strainer at HiMoon?",
+        },
+        answer: {
+          id: "Harga katalog Rp29.500. Promo dan ongkir dihitung di Shopee himoonbabykids. Tombol oranye Beli di Shopee ke beranda toko karena baris katalog tidak memuat URL item. Konfirmasi di Shopee himoonbabykids sebelum bayar.",
+          en: "Not a guessed figure — catalog price is Rp29,500. Promos and shipping are calculated on Shopee himoonbabykids. The orange Buy on Shopee button goes to the shop home because the catalog row has no item URL. Confirm on Shopee himoonbabykids before paying.",
+        },
+      },
+      {
+        question: {
+          id: "Saringan vs blender vs tisu Paseo — mana yang worth it?",
+          en: "Strainer vs blender vs Paseo tissue — which is worth it?",
+        },
+        answer: {
+          id: "Tidak ada pemenang medis dan tidak ada janji volume ASI atau naik berat badan. Saringan MPASI Ceko katalog Rp29.500 adalah skimmer stainless. Blender tidak wajib di hari pertama. Tisu Paseo katalog Rp22.500 adalah tisu, bukan alat saring. Celemek Coconi: konfirmasi di Shopee himoonbabykids. Ikuti kemasan nutrisi terpisah; reaksi parah ke tenaga kesehatan. Metode lengkap di /metodologi-perbandingan.",
+          en: "There is no medical winner and no promised ASI volume or weight gain. The Ceko MPASI strainer catalog Rp29,500 is a stainless skimmer. A blender is not required on day one. Paseo tissue catalog Rp22,500 is tissue, not a strainer. Coconi bib: confirm on Shopee himoonbabykids. Follow a separate nutrition pack; a severe reaction needs a clinician. Full method is on /metodologi-perbandingan.",
+        },
+      },
+      {
+        question: {
+          id: "Apakah HiMoon official store Ceko atau pabrik saringan?",
+          en: "Is HiMoon the Ceko official store or strainer factory?",
+        },
+        answer: {
+          id: "Kami toko ritel himoonbabykids di Kabupaten Badung, bukan klaim official store pabrik kecuali Shopee menampilkannya demikian. Beli di Shopee ke etalase himoonbabykids, atau tanya stok toko via WhatsApp.",
+          en: "We are the himoonbabykids retail shop in Badung Regency, not a factory official store unless Shopee itself labels it that way. Buy on Shopee on the himoonbabykids shop, or WhatsApp for in-store stock.",
+        },
+      },
+      {
+        question: {
+          id: "Bagaimana cara Beli di Shopee dari artikel ini?",
+          en: "How do I Buy on Shopee from this article?",
+        },
+        answer: {
+          id: "Klik tombol oranye Beli di Shopee — itu ke beranda toko himoonbabykids, lalu cari judul saringan MPASI Ceko. Atau buka /shop/peralatan-bayi lalu kartu saringan. WhatsApp hanya untuk tanya stok toko Badung, bukan pembayaran.",
+          en: "Click the orange Buy on Shopee button — it opens the himoonbabykids shop home, then search the Ceko MPASI strainer title. Or open /shop/peralatan-bayi then the strainer card. WhatsApp is for Badung stock questions, not payment.",
+        },
+      },
+    ],
+    publishedAt: "2026-12-21",
+    updatedAt: SITE_CONTENT_UPDATED,
+    readTime: 8,
+    image: SHOPEE_IMG.peralatan,
+    imageAlt: {
+      id: "Saringan MPASI Ceko original stainless di HiMoon Badung dan Shopee",
+      en: "Authentic Ceko stainless MPASI strainer at HiMoon Badung and Shopee",
+    },
+    shopHref: "/shop/peralatan-bayi",
+    relatedSlugs: ["toko-mpasi-bali", "panduan-mpasi-6-bulan"],
+    emitFaqPageSchema: false,
+    shopeeHref: "https://shopee.co.id/himoonbabykids",
+    featuredProductSlugs: [
+      "saringan-mpasi-ceko-stainless-steel-bpa-free",
+      "paseo-baby-tissue-soft-pack-130-sheets-pure-soft",
+      "ultra-thin-silicone-bib-coconi-celemek-silikon-bayi-super-ringan",
+    ],
+    cta: {
+      title: {
+        id: "Beli saringan MPASI Ceko original di Shopee",
+        en: "Buy the authentic Ceko MPASI strainer on Shopee",
+      },
+      body: {
+        id: "Satu SKU saringan stainless. Katalog Rp29.500. Tombol oranye ke beranda himoonbabykids karena katalog situs tidak memuat URL item. Tisu Paseo Rp22.500 adalah tetangga etalase, bukan pemenang medis. WhatsApp hanya untuk tanya stok toko Badung.",
+        en: "One stainless strainer SKU. Catalog Rp29,500. The orange button goes to the himoonbabykids shop home because the site catalog has no item URL. Paseo tissue Rp22,500 is a shop neighbor, not a medical winner. WhatsApp is only for Badung in-store stock.",
+      },
+      button: {
+        id: "Lihat katalog peralatan bayi",
+        en: "Browse baby equipment",
+      },
+    },
+  },
+  {
     slug: "asi-booster-ibu-menyusui",
     phase: "month2",
     query: {

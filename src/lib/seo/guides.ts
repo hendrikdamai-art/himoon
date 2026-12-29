@@ -36,8 +36,8 @@ export const guides: BlogPost[] = [
       en: "The newborn items pregnant and new moms in Bali buy first are diapers, gentle skincare, wipes, and nursing supplies. At HiMoon Baby & Kids, the himoonbabykids Shopee catalog currently starts around Rp22,500 for daily tissue up to about Rp123,000 for diapers. You do not need an MPASI blender before complementary feeding; month one is diapers, lotion, and skin protection. Baby sunscreen such as Moell matters in Bali’s strong sun and should be used as the brand label directs. HiMoon has a Badung store and Shopee checkout. WhatsApp us to confirm diaper size or in-store stock. We sell authentic branded goods. For Denpasar, Canggu, Kuta, or shipping across Indonesia, use Shopee so live stock and shipping match the himoonbabykids shop.",
     },
     content: {
-      id: "Checklist ini untuk ibu hamil trimester akhir dan new mom yang ingin belanja terkurasi, bukan supermall. Setiap item di bawah bisa dilanjutkan ke katalog HiMoon atau Shopee.",
-      en: "This checklist is for late-pregnancy and new moms who want a curated shop, not a department store. Each item below links onward to the HiMoon catalog or Shopee.",
+      id: "Checklist ini untuk ibu hamil trimester akhir dan new mom yang ingin belanja terkurasi, bukan supermall. Setiap item di bawah bisa dilanjutkan ke katalog HiMoon atau Shopee. Alamat toko fisik: [toko bayi Bali di Abianbase, Mengwi, Kab. Badung](/toko-bayi-bali).",
+      en: "This checklist is for late-pregnancy and new moms who want a curated shop, not a department store. Each item below links onward to the HiMoon catalog or Shopee. Physical store: [Bali baby shop in Abianbase, Mengwi, Badung](/toko-bayi-bali).",
     },
     sections: [
       {
@@ -66,8 +66,8 @@ export const guides: BlogPost[] = [
           en: "Shop in Bali vs Shopee",
         },
         body: {
-          id: "Kunjungi toko di Kab. Badung jika ingin lihat fisik. Untuk harga, stok, dan kirim ke alamat, checkout Shopee himoonbabykids adalah jalur tercepat. Tombol oranye di setiap produk mengarah ke etalase yang sama.",
-          en: "Visit the Badung store to see items in person. For live price, stock, and doorstep delivery, checkout on Shopee himoonbabykids is the fastest path. The orange button on each product opens that shop.",
+          id: "Kunjungi [toko bayi Bali HiMoon di Abianbase, Mengwi, Kab. Badung](/toko-bayi-bali) jika ingin lihat fisik. Untuk harga, stok, dan kirim ke alamat, checkout Shopee himoonbabykids adalah jalur tercepat. Tombol oranye di setiap produk mengarah ke etalase yang sama.",
+          en: "Visit the [HiMoon Bali baby shop in Abianbase, Mengwi, Badung](/toko-bayi-bali) to see items in person. For live price, stock, and doorstep delivery, checkout on Shopee himoonbabykids is the fastest path. The orange button on each product opens that shop.",
         },
       },
     ],
@@ -164,8 +164,8 @@ export const guides: BlogPost[] = [
       en: "Baby sunscreen matters in Bali because UV is high year-round, especially for outdoor time in Badung, Canggu, and Denpasar. HiMoon Baby & Kids sells Moell Baby & Kids Sunscreen 30g at a catalog price of Rp79,000, matching Shopee himoonbabykids. The brand positions it for sensitive skin and extra water resistance; always read Moell’s official label for age and application. Buy authentic baby sunscreen at the Badung store, via WhatsApp, or the Buy on Shopee button for live stock. We do not invent reviews; any Shopee rating mentioned on this site is the himoonbabykids shop rating. Patch test if your baby’s skin is very reactive. Related items include Gently lotion and lip care. Ship outside Bali through Shopee.",
     },
     content: {
-      id: "Pencarian beli sunscreen bayi di Indonesia banyak berakhir di Shopee. Halaman ini menjelaskan SKU yang memang kami jual, bukan daftar merek yang tidak ada di etalase.",
-      en: "Searches for baby sunscreen in Indonesia often end on Shopee. This page covers the SKU we actually sell, not brands missing from our shop.",
+      id: "Pencarian beli sunscreen bayi di Indonesia banyak berakhir di Shopee. Halaman ini menjelaskan SKU yang memang kami jual, bukan daftar merek yang tidak ada di etalase. Lihat kemasan di [toko bayi Bali HiMoon, Abianbase/Mengwi](/toko-bayi-bali) atau checkout Shopee.",
+      en: "Searches for baby sunscreen in Indonesia often end on Shopee. This page covers the SKU we actually sell, not brands missing from our shop. See the pack at the [HiMoon Bali baby shop in Abianbase/Mengwi](/toko-bayi-bali) or checkout on Shopee.",
     },
     sections: [
       {
@@ -194,8 +194,8 @@ export const guides: BlogPost[] = [
           en: "How to order",
         },
         body: {
-          id: "Buka kategori Perawatan Kulit Bayi, pilih Moell, lalu Beli di Shopee. Atau kunjungi toko Badung. WhatsApp untuk tanya stok fisik.",
-          en: "Open Baby Skincare, choose Moell, then Buy on Shopee. Or visit the Badung store. WhatsApp for in-store stock.",
+          id: "Buka kategori Perawatan Kulit Bayi, pilih Moell, lalu Beli di Shopee. Atau kunjungi [toko bayi Bali di Abianbase, Mengwi, Kab. Badung](/toko-bayi-bali). WhatsApp untuk tanya stok fisik.",
+          en: "Open Baby Skincare, choose Moell, then Buy on Shopee. Or visit the [Bali baby shop in Abianbase, Mengwi, Badung](/toko-bayi-bali). WhatsApp for in-store stock.",
         },
       },
     ],
@@ -294,8 +294,8 @@ export const guides: BlogPost[] = [
       en: "Parents searching for an MPASI shop in Bali usually need complementary-food nutrition and safe feeding tools. HiMoon Baby & Kids in Badung Regency sells Bunda Elia BB Booster Rice MPASI at Rp55,000 catalog and a stainless MPASI strainer around Rp29,500, following Shopee himoonbabykids. Complementary feeding usually starts around 6 months when a baby can sit and shows interest; begin with smooth textures, tiny portions, and one new food every few days. We are not a nutrition clinic; follow IDAI or your clinician. Shop in-store, on WhatsApp, or Shopee for delivery across Denpasar and Indonesia. Compare with specialist bulk-ingredient MPASI stores if you need that range; HiMoon’s edge is MPASI plus diapers and skincare in one Shopee shop.",
     },
     content: {
-      id: "Kompetitor lokal seperti MPASI Store Bali fokus bahan dan alat masak. HiMoon menempati celah: nutrisi Bunda Elia, peralatan, plus kebutuhan bayi lain yang sama-sama bisa di-checkout Shopee.",
-      en: "Local competitors such as MPASI Store Bali focus on ingredients and cookware. HiMoon occupies the mix of Bunda Elia nutrition, tools, and other baby needs on one Shopee checkout.",
+      id: "Kompetitor lokal seperti MPASI Store Bali fokus bahan dan alat masak. HiMoon menempati celah: nutrisi Bunda Elia, peralatan, plus kebutuhan bayi lain yang sama-sama bisa di-checkout Shopee. Alamat: [toko bayi Bali di Abianbase, Mengwi, Kab. Badung](/toko-bayi-bali), bukan mall Denpasar.",
+      en: "Local competitors such as MPASI Store Bali focus on ingredients and cookware. HiMoon occupies the mix of Bunda Elia nutrition, tools, and other baby needs on one Shopee checkout. Address: [Bali baby shop in Abianbase, Mengwi, Badung](/toko-bayi-bali), not a Denpasar mall.",
     },
     sections: [
       {
@@ -304,8 +304,8 @@ export const guides: BlogPost[] = [
           en: "What we sell for MPASI",
         },
         body: {
-          id: "Nutrisi MPASI Bunda Elia dan peralatan blender, steamer, atau botol sesuai stok Shopee. Nama item dan foto mengikuti etalase himoonbabykids.",
-          en: "Bunda Elia MPASI nutrition and blender, steamer, or bottle tools depending on Shopee stock. Names and photos follow the himoonbabykids listing.",
+          id: "Nutrisi MPASI Bunda Elia dan peralatan sesuai stok Shopee (saringan stainless di Peralatan Bayi). Nama item dan foto mengikuti etalase himoonbabykids. Lihat fisik di [toko bayi Bali Abianbase/Mengwi](/toko-bayi-bali).",
+          en: "Bunda Elia MPASI nutrition and tools depending on Shopee stock (stainless strainer in Baby Equipment). Names and photos follow the himoonbabykids listing. See items in person at the [Bali baby shop in Abianbase/Mengwi](/toko-bayi-bali).",
         },
       },
       {
@@ -676,8 +676,8 @@ export const guides: BlogPost[] = [
       en: "Choosing a baby diaper depends on weight, thigh shape, and how easily skin irritates. HiMoon Baby & Kids in Bali sells MamyPoko Royal Soft at Rp123,000 catalog, plus Makuku when the himoonbabykids Shopee listing shows it. Makuku is often sought for a thin feel; MamyPoko is known for elastic fit and overnight use. Try a small pack before bulk. The Badung store helps if you want to see packaging. For delivery, checkout on Shopee for live size and stock. Change regularly and add skincare if there is rash; severe rash needs a clinician. Our Makuku versus MamyPoko comparison explains our method without fake reviews.",
     },
     content: {
-      id: "Gunakan tips ini untuk pilih ukuran. Detail head-to-head ada di halaman Makuku vs MamyPoko.",
-      en: "Use these tips to pick a size. Head-to-head detail lives on the Makuku vs MamyPoko page.",
+      id: "Gunakan tips ini untuk pilih ukuran. Detail head-to-head ada di halaman Makuku vs MamyPoko. Cek kemasan di [toko bayi Bali Abianbase/Mengwi](/toko-bayi-bali) atau Beli di Shopee.",
+      en: "Use these tips to pick a size. Head-to-head detail lives on the Makuku vs MamyPoko page. Check packs at the [Bali baby shop in Abianbase/Mengwi](/toko-bayi-bali) or Buy on Shopee.",
     },
     sections: [
       {
@@ -696,8 +696,8 @@ export const guides: BlogPost[] = [
           en: "Price",
         },
         body: {
-          id: "Katalog menampilkan MamyPoko Royal Soft Rp123.000. Makuku hanya jika ada di Shopee. Isi per pack berbeda; baca judul listing.",
-          en: "The catalog lists MamyPoko Royal Soft at Rp123,000. Makuku only if Shopee shows it. Pack counts differ; read the listing title.",
+          id: "Katalog menampilkan MamyPoko Royal Soft Rp123.000. Makuku hanya jika ada di Shopee. Isi per pack berbeda; baca judul listing. Ambil di [toko bayi Bali, Abianbase/Mengwi](/toko-bayi-bali) atau kirim Shopee.",
+          en: "The catalog lists MamyPoko Royal Soft at Rp123,000. Makuku only if Shopee shows it. Pack counts differ; read the listing title. Pick up at the [Bali baby shop, Abianbase/Mengwi](/toko-bayi-bali) or ship via Shopee.",
         },
       },
     ],

@@ -42,6 +42,12 @@ export const keywordStrategy = {
       path: "/blog/makuku-vs-mamypoko",
     },
     {
+      query: "harga Gently Hydra Soft original",
+      intent: "commercial",
+      why: "P0 skincare lotion SKU; catalog Rp93.000 (150gr), Shopee CTA is shop-home (no item URL).",
+      path: "/blog/harga-gently-hydra-soft-original",
+    },
+    {
       query: "ASI booster ibu menyusui",
       intent: "commercial",
       why: "Repeat-buy supplement + nursing kit for new moms.",

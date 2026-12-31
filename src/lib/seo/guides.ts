@@ -36,8 +36,8 @@ export const guides: BlogPost[] = [
       en: "The newborn items pregnant and new moms in Bali buy first are diapers, gentle skincare, wipes, and nursing supplies. At HiMoon Baby & Kids, the himoonbabykids Shopee catalog currently starts around Rp22,500 for daily tissue up to about Rp123,000 for diapers. You do not need an MPASI blender before complementary feeding; month one is diapers, lotion, and skin protection. Baby sunscreen such as Moell matters in Bali’s strong sun and should be used as the brand label directs. HiMoon has a Badung store and Shopee checkout. WhatsApp us to confirm diaper size or in-store stock. We sell authentic branded goods. For Denpasar, Canggu, Kuta, or shipping across Indonesia, use Shopee so live stock and shipping match the himoonbabykids shop.",
     },
     content: {
-      id: "Checklist ini untuk ibu hamil trimester akhir dan new mom yang ingin belanja terkurasi, bukan supermall. Setiap item di bawah bisa dilanjutkan ke katalog HiMoon atau Shopee.",
-      en: "This checklist is for late-pregnancy and new moms who want a curated shop, not a department store. Each item below links onward to the HiMoon catalog or Shopee.",
+      id: "Checklist ini untuk ibu hamil trimester akhir dan new mom yang ingin belanja terkurasi, bukan supermall. Setiap item di bawah bisa dilanjutkan ke [Baby Shop Bali](/shop) atau Shopee himoonbabykids.",
+      en: "This checklist is for late-pregnancy and new moms who want a curated shop, not a department store. Each item below links onward to the [Baby Shop Bali](/shop) catalog or Shopee.",
     },
     sections: [
       {
@@ -66,8 +66,8 @@ export const guides: BlogPost[] = [
           en: "Shop in Bali vs Shopee",
         },
         body: {
-          id: "Kunjungi toko di Kab. Badung jika ingin lihat fisik. Untuk harga, stok, dan kirim ke alamat, checkout Shopee himoonbabykids adalah jalur tercepat. Tombol oranye di setiap produk mengarah ke etalase yang sama.",
-          en: "Visit the Badung store to see items in person. For live price, stock, and doorstep delivery, checkout on Shopee himoonbabykids is the fastest path. The orange button on each product opens that shop.",
+          id: "Kunjungi toko di Kab. Badung jika ingin lihat fisik. Untuk harga, stok, dan kirim ke alamat, checkout Shopee himoonbabykids adalah jalur tercepat. Katalog lengkap ada di [Baby Shop Bali](/shop); tombol oranye di setiap produk mengarah ke etalase yang sama.",
+          en: "Visit the Badung store to see items in person. For live price, stock, and doorstep delivery, checkout on Shopee himoonbabykids is the fastest path. The full catalog is on [Baby Shop Bali](/shop); the orange button on each product opens that shop.",
         },
       },
     ],
@@ -164,8 +164,8 @@ export const guides: BlogPost[] = [
       en: "Baby sunscreen matters in Bali because UV is high year-round, especially for outdoor time in Badung, Canggu, and Denpasar. HiMoon Baby & Kids sells Moell Baby & Kids Sunscreen 30g at a catalog price of Rp79,000, matching Shopee himoonbabykids. The brand positions it for sensitive skin and extra water resistance; always read Moell’s official label for age and application. Buy authentic baby sunscreen at the Badung store, via WhatsApp, or the Buy on Shopee button for live stock. We do not invent reviews; any Shopee rating mentioned on this site is the himoonbabykids shop rating. Patch test if your baby’s skin is very reactive. Related items include Gently lotion and lip care. Ship outside Bali through Shopee.",
     },
     content: {
-      id: "Pencarian beli sunscreen bayi di Indonesia banyak berakhir di Shopee. Halaman ini menjelaskan SKU yang memang kami jual, bukan daftar merek yang tidak ada di etalase.",
-      en: "Searches for baby sunscreen in Indonesia often end on Shopee. This page covers the SKU we actually sell, not brands missing from our shop.",
+      id: "Pencarian beli sunscreen bayi di Indonesia banyak berakhir di Shopee. Halaman ini menjelaskan SKU yang memang kami jual, bukan daftar merek yang tidak ada di etalase. Katalog lengkap ada di [Baby Shop Bali](/shop).",
+      en: "Searches for baby sunscreen in Indonesia often end on Shopee. This page covers the SKU we actually sell, not brands missing from our shop. The full catalog is on [Baby Shop Bali](/shop).",
     },
     sections: [
       {
@@ -294,8 +294,8 @@ export const guides: BlogPost[] = [
       en: "Parents searching for an MPASI shop in Bali usually need complementary-food nutrition and safe feeding tools. HiMoon Baby & Kids in Badung Regency sells Bunda Elia BB Booster Rice MPASI at Rp55,000 catalog and a stainless MPASI strainer around Rp29,500, following Shopee himoonbabykids. Complementary feeding usually starts around 6 months when a baby can sit and shows interest; begin with smooth textures, tiny portions, and one new food every few days. We are not a nutrition clinic; follow IDAI or your clinician. Shop in-store, on WhatsApp, or Shopee for delivery across Denpasar and Indonesia. Compare with specialist bulk-ingredient MPASI stores if you need that range; HiMoon’s edge is MPASI plus diapers and skincare in one Shopee shop.",
     },
     content: {
-      id: "Kompetitor lokal seperti MPASI Store Bali fokus bahan dan alat masak. HiMoon menempati celah: nutrisi Bunda Elia, peralatan, plus kebutuhan bayi lain yang sama-sama bisa di-checkout Shopee.",
-      en: "Local competitors such as MPASI Store Bali focus on ingredients and cookware. HiMoon occupies the mix of Bunda Elia nutrition, tools, and other baby needs on one Shopee checkout.",
+      id: "Kompetitor lokal seperti MPASI Store Bali fokus bahan dan alat masak. HiMoon menempati celah: nutrisi Bunda Elia, peralatan, plus kebutuhan bayi lain yang sama-sama bisa di-checkout Shopee. Lihat katalog lengkap di [Baby Shop Bali](/shop).",
+      en: "Local competitors such as MPASI Store Bali focus on ingredients and cookware. HiMoon occupies the mix of Bunda Elia nutrition, tools, and other baby needs on one Shopee checkout. See the full catalog on [Baby Shop Bali](/shop).",
     },
     sections: [
       {
@@ -794,8 +794,8 @@ export const guides: BlogPost[] = [
       en: "Makuku versus MamyPoko is a common diaper comparison for new moms in Indonesia. HiMoon Baby & Kids in Bali sells both depending on Shopee himoonbabykids stock, with MamyPoko Royal Soft at Rp123,000 catalog and Makuku only when Shopee lists it. We do not name an eternal winner and we do not invent star ratings. Makuku is often chosen for a thinner feel in Bali heat. MamyPoko is often chosen for elastic fit and overnight use. Trial a small pack, follow the weight chart, and watch thigh leaks. Full method is on our comparison-methodology page: shop-floor facts, Bali climate, and repeatable criteria — not a fake survey. Buy at the Badung store or via Shopee. If rash appears, switch brands and see a clinician.",
     },
     content: {
-      id: "Ini perbandingan ritel, bukan uji lab. Sumber: etalase HiMoon/Shopee, label kemasan, dan kondisi panas-lembab Bali.",
-      en: "This is a retail comparison, not a lab test. Sources: HiMoon/Shopee listings, pack labels, and Bali heat-humidity.",
+      id: "Ini perbandingan ritel, bukan uji lab. Sumber: etalase HiMoon/Shopee, label kemasan, dan kondisi panas-lembab Bali. Beli popok di [Baby Shop Bali](/shop) lalu checkout Shopee.",
+      en: "This is a retail comparison, not a lab test. Sources: HiMoon/Shopee listings, pack labels, and Bali heat-humidity. Buy diapers from [Baby Shop Bali](/shop), then checkout on Shopee.",
     },
     sections: [
       {
@@ -899,8 +899,8 @@ export const guides: BlogPost[] = [
       en: "ASI booster is searched by nursing moms who want a lactation supplement alongside feeding. HiMoon Baby & Kids sells ASI booster and Mom Uung when they appear on Shopee himoonbabykids, at the live listing price rather than a fixed number on this page. We are a Badung retailer, not a lactation clinic; using a supplement must follow the label and your clinician. Included: authentic listed product, WhatsApp help, Bali pickup or Shopee ship. Not included: a promised milk-volume outcome. Combine with MPASI if the baby is six months, and with skincare only if those SKUs are in the shop. The most accurate checkout is Buy on Shopee for live stock.",
     },
     content: {
-      id: "Halaman ini untuk niat beli, bukan diagnosis production ASI rendah.",
-      en: "This page is for purchase intent, not a low-supply diagnosis.",
+      id: "Halaman ini untuk niat beli, bukan diagnosis production ASI rendah. Katalog lengkap ada di [Baby Shop Bali](/shop).",
+      en: "This page is for purchase intent, not a low-supply diagnosis. The full catalog is on [Baby Shop Bali](/shop).",
     },
     sections: [
       {

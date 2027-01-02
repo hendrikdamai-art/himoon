@@ -1,8 +1,7 @@
 import { shopCategories, siteConfig } from "@/lib/site-config";
-import { SITE_CONTENT_UPDATED } from "@/lib/seo/constants";
-import { moneyPageFaqs } from "@/lib/seo/keywords";
+import { PRICE_RANGE_IDR, SITE_CONTENT_UPDATED } from "@/lib/seo/constants";
 import type { BlogPost, GuideFaq, Product } from "@/types/catalog";
-import { productPath } from "@/lib/utils";
+import { formatPrice, productPath, resolveShopeeCheckoutUrl } from "@/lib/utils";
 
 function absoluteUrl(pathOrUrl: string) {
   if (pathOrUrl.startsWith("http://") || pathOrUrl.startsWith("https://")) return pathOrUrl;
@@ -28,7 +27,7 @@ export function localBusinessSchema() {
     logo: `${siteConfig.url}/logo.png`,
     email: siteConfig.email,
     telephone: `+${siteConfig.whatsappNumber.replace(/\D/g, "")}`,
-    priceRange: "Rp22.500-Rp123.000",
+    priceRange: `${formatPrice(PRICE_RANGE_IDR.min)}-${formatPrice(PRICE_RANGE_IDR.max)}`,
     currenciesAccepted: "IDR",
     paymentAccepted: "Cash, Shopee",
     address: {
@@ -143,7 +142,7 @@ export function webPageSchema({
   };
 }
 
-export function faqSchema(faqs: readonly GuideFaq[] | typeof moneyPageFaqs) {
+export function faqSchema(faqs: readonly GuideFaq[]) {
   return {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -202,6 +201,43 @@ export function articleSchema(guide: BlogPost) {
   };
 }
 
+export function aggregateOfferSchema({
+  path,
+  name = "Katalog perlengkapan bayi HiMoon",
+  description,
+  lowPrice,
+  highPrice,
+  offerCount,
+}: {
+  path: string;
+  name?: string;
+  description?: string;
+  lowPrice: number;
+  highPrice: number;
+  offerCount: number;
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    name,
+    description,
+    url: absoluteUrl(path),
+    brand: {
+      "@type": "Brand",
+      name: siteConfig.name,
+    },
+    offers: {
+      "@type": "AggregateOffer",
+      priceCurrency: "IDR",
+      lowPrice: String(lowPrice),
+      highPrice: String(highPrice),
+      offerCount: String(offerCount),
+      availability: "https://schema.org/InStock",
+      url: siteConfig.shopeeShopUrl,
+    },
+  };
+}
+
 export function itemListSchema(
   name: string,
   items: { name: string; url: string }[],
@@ -227,7 +263,7 @@ export function productSchema(product: Product) {
 
   const offer: Record<string, unknown> = {
     "@type": "Offer",
-    url: product.shopeeUrl,
+    url: resolveShopeeCheckoutUrl(product),
     priceCurrency: "IDR",
     availability: product.inStock
       ? "https://schema.org/InStock"
